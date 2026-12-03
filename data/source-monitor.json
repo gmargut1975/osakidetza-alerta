@@ -1,6 +1,6 @@
 {
  "version": 2,
- "checkedAt": "2026-12-02T03:14:21.794Z",
+ "checkedAt": "2026-12-03T02:49:36.671Z",
  "sources": [
   {
    "key": "comisiones2026",
@@ -11,10 +11,10 @@
    "ok": true,
    "status": 200,
    "error": "",
-   "count": 172,
-   "hash": "c68c05bdec6925ef",
-   "checkedAt": "2026-12-02T03:14:21.794Z",
-   "changedAt": "2026-11-26T19:11:08.403Z"
+   "count": 173,
+   "hash": "e4784e15513edfb2",
+   "checkedAt": "2026-12-03T02:49:36.671Z",
+   "changedAt": "2026-12-03T02:49:36.671Z"
   },
   {
    "key": "comisiones2025",
@@ -27,7 +27,7 @@
    "error": "",
    "count": 132,
    "hash": "77f324c1858c86af",
-   "checkedAt": "2026-12-02T03:14:21.794Z",
+   "checkedAt": "2026-12-03T02:49:36.671Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -39,10 +39,10 @@
    "ok": true,
    "status": 200,
    "error": "",
-   "count": 553,
-   "hash": "c4cb0f464447d56f",
-   "checkedAt": "2026-12-02T03:14:21.794Z",
-   "changedAt": "2026-12-02T03:14:21.794Z"
+   "count": 554,
+   "hash": "a429074b48ba0054",
+   "checkedAt": "2026-12-03T02:49:36.671Z",
+   "changedAt": "2026-12-03T02:49:36.671Z"
   },
   {
    "key": "jefaturas2025",
@@ -55,7 +55,7 @@
    "error": "",
    "count": 479,
    "hash": "66143b22347640ab",
-   "checkedAt": "2026-12-02T03:14:21.794Z",
+   "checkedAt": "2026-12-03T02:49:36.671Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -69,7 +69,7 @@
    "error": "",
    "count": 30,
    "hash": "eb07d21ecb1d9061",
-   "checkedAt": "2026-12-02T03:14:21.794Z",
+   "checkedAt": "2026-12-03T02:49:36.671Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -83,7 +83,7 @@
    "error": "",
    "count": 54,
    "hash": "a304df315c59aa2c",
-   "checkedAt": "2026-12-02T03:14:21.794Z",
+   "checkedAt": "2026-12-03T02:49:36.671Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -95,10 +95,10 @@
    "ok": true,
    "status": 200,
    "error": "",
-   "count": 85,
-   "hash": "93aa3d98e8c87c5f",
-   "checkedAt": "2026-12-02T03:14:21.794Z",
-   "changedAt": "2026-11-24T13:06:15.252Z"
+   "count": 86,
+   "hash": "0340e2e1e4fe3f7a",
+   "checkedAt": "2026-12-03T02:49:36.671Z",
+   "changedAt": "2026-12-03T02:49:36.671Z"
   },
   {
    "key": "lanpoltsa",
@@ -109,10 +109,10 @@
    "ok": true,
    "status": 200,
    "error": "",
-   "count": 269,
-   "hash": "1dd6bc4d333186ec",
-   "checkedAt": "2026-12-02T03:14:21.794Z",
-   "changedAt": "2026-11-24T13:06:15.252Z"
+   "count": 270,
+   "hash": "51f7370625190dd0",
+   "checkedAt": "2026-12-03T02:49:36.671Z",
+   "changedAt": "2026-12-03T02:49:36.671Z"
   },
   {
    "key": "ope2325",
@@ -123,10 +123,10 @@
    "ok": true,
    "status": 200,
    "error": "",
-   "count": 22,
-   "hash": "52d953a3ef10536b",
-   "checkedAt": "2026-12-02T03:14:21.794Z",
-   "changedAt": "2026-12-02T03:14:21.794Z"
+   "count": 23,
+   "hash": "afd3fc4e243e9667",
+   "checkedAt": "2026-12-03T02:49:36.671Z",
+   "changedAt": "2026-12-03T02:49:36.671Z"
   },
   {
    "key": "ope2022",
@@ -139,7 +139,7 @@
    "error": "",
    "count": 83,
    "hash": "a6baac4fb1fc60c0",
-   "checkedAt": "2026-12-02T03:14:21.794Z",
+   "checkedAt": "2026-12-03T02:49:36.671Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -153,7 +153,7 @@
    "error": "",
    "count": 164,
    "hash": "6f0586c40b65c8fe",
-   "checkedAt": "2026-12-02T03:14:21.794Z",
+   "checkedAt": "2026-12-03T02:49:36.671Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -167,7 +167,7 @@
    "error": "",
    "count": 21,
    "hash": "ff9210a812239484",
-   "checkedAt": "2026-12-02T03:14:21.794Z",
+   "checkedAt": "2026-12-03T02:49:36.671Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -181,7 +181,7 @@
    "error": "",
    "count": 3,
    "hash": "3ff1c551e57dff5d",
-   "checkedAt": "2026-12-02T03:14:21.794Z",
+   "checkedAt": "2026-12-03T02:49:36.671Z",
    "changedAt": "2026-10-28T14:42:46.786Z"
   },
   {
@@ -195,7 +195,7 @@
    "error": "",
    "count": 0,
    "hash": "c4971aba58479f1e",
-   "checkedAt": "2026-12-02T03:14:21.794Z",
+   "checkedAt": "2026-12-03T02:49:36.671Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -209,7 +209,7 @@
    "error": "",
    "count": 39,
    "hash": "c6e060ded05ace00",
-   "checkedAt": "2026-12-02T03:14:21.794Z",
+   "checkedAt": "2026-12-03T02:49:36.671Z",
    "changedAt": "2026-11-26T09:01:55.571Z"
   },
   {
@@ -223,7 +223,7 @@
    "error": "",
    "count": 44,
    "hash": "2ea49bf0eb25d87f",
-   "checkedAt": "2026-12-02T03:14:21.794Z",
+   "checkedAt": "2026-12-03T02:49:36.671Z",
    "changedAt": "2026-11-08T09:35:21.464Z"
   },
   {
@@ -236,9 +236,9 @@
    "status": 200,
    "error": "",
    "count": 0,
-   "hash": "9cb1535656eea2d7",
-   "checkedAt": "2026-12-02T03:14:21.794Z",
-   "changedAt": "2026-12-02T03:14:21.794Z"
+   "hash": "184ddded35c6f5e0",
+   "checkedAt": "2026-12-03T02:49:36.671Z",
+   "changedAt": "2026-12-03T02:49:36.671Z"
   },
   {
    "key": "ctap",
@@ -249,10 +249,10 @@
    "ok": true,
    "status": 200,
    "error": "",
-   "count": 125,
-   "hash": "44ff34f0838ee74f",
-   "checkedAt": "2026-12-02T03:14:21.794Z",
-   "changedAt": "2026-11-18T09:29:47.515Z"
+   "count": 126,
+   "hash": "9c5e79d688363f24",
+   "checkedAt": "2026-12-03T02:49:36.671Z",
+   "changedAt": "2026-12-03T02:49:36.671Z"
   },
   {
    "key": "traslados",
@@ -265,7 +265,7 @@
    "error": "",
    "count": 0,
    "hash": "9a327c9e5613dad4",
-   "checkedAt": "2026-12-02T03:14:21.794Z",
+   "checkedAt": "2026-12-03T02:49:36.671Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -278,9 +278,9 @@
    "status": 200,
    "error": "",
    "count": 0,
-   "hash": "626613e1de16f34b",
-   "checkedAt": "2026-12-02T03:14:21.794Z",
-   "changedAt": "2026-11-23T15:32:28.661Z"
+   "hash": "2beecb0b24269228",
+   "checkedAt": "2026-12-03T02:49:36.671Z",
+   "changedAt": "2026-12-03T02:49:36.671Z"
   },
   {
    "key": "noticiasProfesionales",
@@ -293,14 +293,14 @@
    "error": "",
    "count": 0,
    "hash": "4fc1e1b31acb3425",
-   "checkedAt": "2026-12-02T03:14:21.794Z",
+   "checkedAt": "2026-12-03T02:49:36.671Z",
    "changedAt": "2026-11-22T18:09:02.822Z"
   }
  ],
  "bopv": {
   "yy": "26",
-  "lastNumber": 230,
-  "lastDate": "2026-12-01",
+  "lastNumber": 231,
+  "lastDate": "2026-12-02",
   "filter": 2
  },
  "items": [
@@ -321,6 +321,58 @@
    "url": "https://www.osakidetza.euskadi.eus/ope-2023-2024-2025/webosk00-procon/es/#:~:text=Se%20informa%20a%20las%20personas%20aspirantes%20inscritas"
   },
   {
+   "id": "comisiones2026-1j933hl",
+   "src": "comisiones2026",
+   "process": "Comisiones de servicios",
+   "kind": "Solicitud / inscripción",
+   "title": "Técnico/a Responsable de Área Corporativa – Técnico/a Superior Económico/a (Administración y Registro de Personal)",
+   "org": "Dirección General",
+   "categories": [
+    "Técnico/a Superior Económico/a"
+   ],
+   "published": "2026-12-03",
+   "start": "2026-12-03",
+   "end": "2026-12-17",
+   "estimated": false,
+   "literal": "Plazo de presentación de solicitudes: abierto desde el 03/12/2026 hasta el 17/12/2026, ambos inclusive.",
+   "summary": "TÉCNICO/A RESPONSABLE DE ÁREA CORPORATIVA - TÉCNICO/A SUPERIOR ECONÓMICO/A (ADMINISTRACIÓN Y REGISTRO DE PERSONAL) - DIRECCIÓN GENERAL - Plazo de presentación de solicitudes: abierto desde el 03/12/2026 hasta el 17/12/2026, ambos inclusive.",
+   "url": "https://www.osakidetza.euskadi.eus/comisiones-servicios-2026/webosk00-procon/es/adjuntos/261202_C_SERV_PIT_MID_TCO_RES_PERS_DIR_RRHH_a.pdf"
+  },
+  {
+   "id": "jefaturas2026-18g2r4t",
+   "src": "jefaturas2026",
+   "process": "Jefaturas (concurso de méritos)",
+   "kind": "Recurso de alzada",
+   "title": "Jefe/a de Servicio Sanitario del Hospital de Zaldibar · Lista Definitiva/Comisión de valoración",
+   "org": "Red de Salud Mental de Bizkaia",
+   "categories": [
+    "Jefe/a de Servicio Sanitario del Hospital de Zaldibar"
+   ],
+   "published": "2026-12-03",
+   "start": "2026-12-03",
+   "end": "2027-01-04",
+   "estimated": false,
+   "literal": "Plazo para presentar recursos de alzada: abierto desde el 03/12/2026 hasta el 04/01/2027, ambos inclusive.",
+   "summary": "JEFE/A DE SERVICIO SANITARIO DEL HOSPITAL DE ZALDIBAR - RED DE SALUD MENTAL DE BIZKAIA - Lista Definitiva/Comisión de valoración - Plazo para presentar recursos de alzada: abierto desde el 03/12/2026 hasta el 04/01/2027, ambos inclusive.",
+   "url": "https://www.osakidetza.euskadi.eus/convocatorias-jefaturas-2026/webosk00-procon/es/adjuntos/261013_CONC_J_SERV_SALUD_MENT_RSMB_L_DEF_COM_VALOR_a.pdf"
+  },
+  {
+   "id": "ctap-nfwaow",
+   "src": "ctap",
+   "process": "Traslados",
+   "kind": "Renuncia / desistimiento",
+   "title": "Aviso: próxima asignación provisional de destinos · ciclo mayo 2026",
+   "org": "",
+   "categories": [],
+   "published": "2026-12-02",
+   "start": "2026-12-02",
+   "end": "2026-12-11",
+   "estimated": false,
+   "literal": "De conformidad con la base 3.2.2 del Acuerdo de 27 de noviembre de 2019, por el que se aprueban las bases del concurso de traslados abierto y permanente, aquellas aspirantes que deseen renunciar a su participación en el concurso de traslados abierto y permanente, disponen de plazo hasta el día 11 de diciembre de 2026, incluido, haciendo uso del botón…",
+   "summary": "Con fecha 28 de diciembre de 2026 está prevista la publicación, en la web de concurso de traslados abierto y permanente de Osakidetza-Servicio vasco de salud, de las Resoluciones de la directora de Personas y Talento de Osakidetza que contienen la relación provisional de personas admitidas por el orden de puntuación total alcanzada, la relación provisional de personas excluidas y la asignación provisional de…",
+   "url": "https://hh-sp.osakidetza.eus/B96/home_usuario_publico.xhtml"
+  },
+  {
    "id": "jefaturas2026-mvf5ur",
    "src": "jefaturas2026",
    "process": "Jefaturas (concurso de méritos)",
@@ -337,6 +389,62 @@
    "literal": "Plazo de presentación de solicitudes: abierto desde el 02/12/2026 hasta el 16/12/2026, ambos inclusive.",
    "summary": "JEFE/A DE SERVICIO CORPORATIVO EN EL SERVICIO DE ADMINISTRACIÓN Y REGISTRO DE PERSONAL - DIRECCIÓN GENERAL - Plazo de presentación de solicitudes: abierto desde el 02/12/2026 hasta el 16/12/2026, ambos inclusive.",
    "url": "https://www.osakidetza.euskadi.eus/convocatorias-jefaturas-2026/webosk00-procon/es/adjuntos/261201_L_DESIG_J_SERV_PERS_DIR_RRHH_a.pdf"
+  },
+  {
+   "id": "ope2325-67ib4a",
+   "src": "ope2325",
+   "process": "OPE 2023-2024-2025",
+   "kind": "Reclamación",
+   "title": "OPE 2023-2024-2025: Publicación Relación Aprobados",
+   "org": "",
+   "categories": [
+    "F.E. Médico/a Emergencias",
+    "F.E. Médico/a Pediatría Hospitalaria",
+    "F.E. Médico/a UGS",
+    "Bibliotecario/a",
+    "Letrado Corporativo",
+    "Técnico/a Superior Jurídico/a",
+    "Técnico/a Superior Mantenimiento e Instalaciones",
+    "Enfermero/a Salud Mental",
+    "Matrón/a",
+    "Terapeuta Ocupacional",
+    "Técnico/a Medio Mantenimiento e Instalaciones",
+    "Técnico/a Especialista Dietetica",
+    "Técnico/a Especialista Radioterapia",
+    "Conductor/a Vehículos Emergencias",
+    "Oficial/a Mantenimiento Calefactor-Fontanero/a",
+    "Oficial/a Mantenimiento Eléctrico/a",
+    "Oficial/a Mantenimiento Mecánico/a"
+   ],
+   "published": "2026-12-02",
+   "start": "2026-12-03",
+   "end": "2026-12-17",
+   "estimated": false,
+   "literal": "El plazo para la presentación de reclamaciones contra las referidas resoluciones se extenderá desde el día 3 de diciembre hasta el 17 de diciembre de 2026, ambos incluidos, debiendo utilizar la aplicación disponible en la web de OPE 2023-2024-2025.",
+   "summary": "Hoy, día 2 de diciembre de 2026, está prevista la publicación en la web OPE 2023-2024-2025 las Resoluciones que contienen la Relación de aprobados correspondientes a las siguientes categorías: F.E. MÉDICO/A EMERGENCIAS F.E. MÉDICO/A PEDIATRÍA HOSPITALARIA F.E. MÉDICO/A UGS BIBLIOTECARIO/A LETRADO CORPORATIVO TÉCNICO/A SUPERIOR JURÍDICO/A TÉCNICO/A SUPERIOR MANTENIMIENTO E INSTALACIONES ENFERMERO/A SALUD MENTAL…",
+   "url": "https://www.osakidetza.euskadi.eus/ope-2023-2024-2025/webosk00-procon/es/#:~:text=Hoy%2C%20d%C3%ADa%202%20de%20diciembre%20de%202026"
+  },
+  {
+   "id": "temporal-1274n8k",
+   "src": "temporal",
+   "process": "Listas de contratación temporal",
+   "kind": "Recurso de alzada",
+   "title": "Publicación Listas Definitivas",
+   "org": "",
+   "categories": [
+    "Enfermero/a Pediatría"
+   ],
+   "published": "2026-12-02",
+   "start": "2026-12-02",
+   "end": "2027-01-04",
+   "estimated": false,
+   "literal": "Plazo para interponer recurso de alzada hasta el 4 de enero de 2027, inclusive.",
+   "summary": "Hoy, 2 de diciembre de 2026, está prevista la publicación de las Listas definitivas de contratación temporal de: ENFERMERO/A PEDIATRÍA Plazo para interponer recurso de alzada hasta el 4 de enero de 2027, inclusive.",
+   "url": "https://www.osakidetza.euskadi.eus/contratacion-temporal/webosk00-procon/es/#:~:text=Hoy%2C%202%20de%20diciembre%20de%202026%2C%20est%C3%A1",
+   "altUrl": "https://lanpoltsa.osakidetza.eus/c28/avisos-generales",
+   "aliases": [
+    "lanpoltsa-4542"
+   ]
   },
   {
    "id": "jefaturas2026-1l2y2w4",
@@ -398,6 +506,22 @@
    "process": "OPE 2023-2024-2025",
    "kind": "Prueba / examen",
    "title": "NOTA INFORMATIVA: Letrado/a Corporativo/a - Corrección Resultados pruebas - OPE 23-24-25",
+   "org": "",
+   "categories": [],
+   "published": "2026-12-01",
+   "start": "",
+   "end": "",
+   "estimated": false,
+   "literal": "",
+   "summary": "Hoy, 1 de diciembre está prevista la publicación en la aplicación web de la OPE la RESOLUCIÓN que contiene la corrección de los resultados de las pruebas selectivas. Las personas aspirantes interesadas dispondrán de un plazo de 10 días hábiles para formular reclamaciones contados a partir del siguiente al de la publicación de la resolución de aprobados, que se publicará en las próximas semanas. NOTA INFORMATIVA:…",
+   "url": "https://www.osakidetza.euskadi.eus/ope-2023-2024-2025/webosk00-procon/es/#:~:text=Hoy%2C%201%20de%20diciembre%20est%C3%A1%20prevista%20la"
+  },
+  {
+   "id": "ope2325-6qsmzp",
+   "src": "ope2325",
+   "process": "OPE 2023-2024-2025",
+   "kind": "Prueba / examen",
+   "title": "Hoy, 1 de diciembre está prevista la publicación en la aplicación web de la OPE la RESOLUCIÓN que contiene la corrección de los resultados de las…",
    "org": "",
    "categories": [],
    "published": "2026-12-01",
@@ -51805,37 +51929,6 @@
    "literal": "El plazo para la elección de destinos por parte de las personas incluidas en el anexo I (aspirantes con opción a destino) de las referidas resoluciones se extenderá desde el día 20 de noviembre hasta el día 3 de diciembre de 2024, ambos incluidos. En el mismo plazo las personas interesadas podrán presentar reclamación contra las resoluciones indicadas,…",
    "summary": "En relación con la publicación de las Resoluciones que contienen la relación provisionales de aspirantes correspondientes a OPE Estabilización se remite esta información: Hoy, día 19 de noviembre de 2024 está prevista la publicación en la web OPE 20, 21, 22 y Estabilización de las Resoluciones que contienen la relación provisional de aspirantes correspondientes a las siguientes categorías: FEM ENFERMEDADES…",
    "url": "https://www.osakidetza.euskadi.eus/ope-estabilizacion/webosk00-procon/es/#:~:text=Hoy%2C%20d%C3%ADa%2019%20de%20noviembre%20de%202024"
-  },
-  {
-   "id": "opeEstabilizacion-1vovx4r",
-   "src": "opeEstabilizacion",
-   "process": "OPE Estabilización",
-   "kind": "Reclamación",
-   "title": "OPE Estabilización: Publicación Web Resoluciones Relaciones Provisionales de Aspirantes (I)",
-   "org": "",
-   "categories": [
-    "FEM Anestesiología y Reanimación",
-    "FEM Cardiología",
-    "FEM Cardiología - Cardiología Hemodinámica",
-    "FEM Cirugía Cardiovascular",
-    "FEM Medicina Intensiva",
-    "FEM Oncología Radioterápica",
-    "FEM Otorrinolaringología",
-    "FEM Psiquiatría",
-    "Ft Biólogo/a",
-    "Terapeuta Ocupacional",
-    "Téc. Esp. Higiene Bucodental",
-    "Téc. Esp. Instalaciones Climatización",
-    "Téc. Esp. Instalaciones Electromedicina",
-    "Of. Costura"
-   ],
-   "published": "2024-11-18",
-   "start": "2024-11-19",
-   "end": "2024-12-02",
-   "estimated": false,
-   "literal": "El plazo para la elección de destinos por parte de las personas incluidas en el anexo I (aspirantes con opción a destino) de las referidas resoluciones se extenderá desde el día 19 de noviembre hasta el día 2 de diciembre de 2024, ambos incluidos. En el mismo plazo las personas interesadas podrán presentar reclamación contra las resoluciones indicadas,…",
-   "summary": "En relación con la publicación de las Resoluciones que contienen la relación provisionales de aspirantes correspondientes a OPE Estabilización se remite esta información: Hoy, día 18 de noviembre de 2024 está prevista la publicación en la web OPE 20, 21, 22 y Estabilización de las Resoluciones que contienen la relación provisional de aspirantes correspondientes a las siguientes categorías: FEM ANESTESIOLOGÍA Y…",
-   "url": "https://www.osakidetza.euskadi.eus/ope-estabilizacion/webosk00-procon/es/#:~:text=Hoy%2C%20d%C3%ADa%2018%20de%20noviembre%20de%202024"
   }
  ]
 }
