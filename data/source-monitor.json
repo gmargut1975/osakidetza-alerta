@@ -1,6 +1,6 @@
 {
  "version": 2,
- "checkedAt": "2026-12-04T03:44:25.241Z",
+ "checkedAt": "2026-12-04T13:50:21.505Z",
  "sources": [
   {
    "key": "comisiones2026",
@@ -11,10 +11,10 @@
    "ok": true,
    "status": 200,
    "error": "",
-   "count": 173,
-   "hash": "e4784e15513edfb2",
-   "checkedAt": "2026-12-04T03:44:25.241Z",
-   "changedAt": "2026-12-03T02:49:36.671Z"
+   "count": 174,
+   "hash": "ab30e51aa4d1dea8",
+   "checkedAt": "2026-12-04T13:50:21.505Z",
+   "changedAt": "2026-12-04T13:50:21.505Z"
   },
   {
    "key": "comisiones2025",
@@ -27,7 +27,7 @@
    "error": "",
    "count": 132,
    "hash": "77f324c1858c86af",
-   "checkedAt": "2026-12-04T03:44:25.241Z",
+   "checkedAt": "2026-12-04T13:50:21.505Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -39,10 +39,10 @@
    "ok": true,
    "status": 200,
    "error": "",
-   "count": 556,
-   "hash": "4fb98e2d5c359964",
-   "checkedAt": "2026-12-04T03:44:25.241Z",
-   "changedAt": "2026-12-04T03:44:25.241Z"
+   "count": 557,
+   "hash": "37630001275ced08",
+   "checkedAt": "2026-12-04T13:50:21.505Z",
+   "changedAt": "2026-12-04T13:50:21.505Z"
   },
   {
    "key": "jefaturas2025",
@@ -55,7 +55,7 @@
    "error": "",
    "count": 479,
    "hash": "66143b22347640ab",
-   "checkedAt": "2026-12-04T03:44:25.241Z",
+   "checkedAt": "2026-12-04T13:50:21.505Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -69,7 +69,7 @@
    "error": "",
    "count": 30,
    "hash": "eb07d21ecb1d9061",
-   "checkedAt": "2026-12-04T03:44:25.241Z",
+   "checkedAt": "2026-12-04T13:50:21.505Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -83,7 +83,7 @@
    "error": "",
    "count": 54,
    "hash": "a304df315c59aa2c",
-   "checkedAt": "2026-12-04T03:44:25.241Z",
+   "checkedAt": "2026-12-04T13:50:21.505Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -97,7 +97,7 @@
    "error": "",
    "count": 86,
    "hash": "0340e2e1e4fe3f7a",
-   "checkedAt": "2026-12-04T03:44:25.241Z",
+   "checkedAt": "2026-12-04T13:50:21.505Z",
    "changedAt": "2026-12-03T02:49:36.671Z"
   },
   {
@@ -111,7 +111,7 @@
    "error": "",
    "count": 271,
    "hash": "fd5348a4c59258f4",
-   "checkedAt": "2026-12-04T03:44:25.241Z",
+   "checkedAt": "2026-12-04T13:50:21.505Z",
    "changedAt": "2026-12-04T03:44:25.241Z"
   },
   {
@@ -125,7 +125,7 @@
    "error": "",
    "count": 23,
    "hash": "afd3fc4e243e9667",
-   "checkedAt": "2026-12-04T03:44:25.241Z",
+   "checkedAt": "2026-12-04T13:50:21.505Z",
    "changedAt": "2026-12-03T02:49:36.671Z"
   },
   {
@@ -139,7 +139,7 @@
    "error": "",
    "count": 83,
    "hash": "a6baac4fb1fc60c0",
-   "checkedAt": "2026-12-04T03:44:25.241Z",
+   "checkedAt": "2026-12-04T13:50:21.505Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -153,7 +153,7 @@
    "error": "",
    "count": 164,
    "hash": "6f0586c40b65c8fe",
-   "checkedAt": "2026-12-04T03:44:25.241Z",
+   "checkedAt": "2026-12-04T13:50:21.505Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -167,7 +167,7 @@
    "error": "",
    "count": 21,
    "hash": "ff9210a812239484",
-   "checkedAt": "2026-12-04T03:44:25.241Z",
+   "checkedAt": "2026-12-04T13:50:21.505Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -181,7 +181,7 @@
    "error": "",
    "count": 3,
    "hash": "3ff1c551e57dff5d",
-   "checkedAt": "2026-12-04T03:44:25.241Z",
+   "checkedAt": "2026-12-04T13:50:21.505Z",
    "changedAt": "2026-10-28T14:42:46.786Z"
   },
   {
@@ -194,9 +194,9 @@
    "status": 200,
    "error": "",
    "count": 0,
-   "hash": "c4971aba58479f1e",
-   "checkedAt": "2026-12-04T03:44:25.241Z",
-   "changedAt": "2026-10-23T10:17:45.441Z"
+   "hash": "661e51daa9cab7f2",
+   "checkedAt": "2026-12-04T13:50:21.505Z",
+   "changedAt": "2026-12-04T13:50:21.505Z"
   },
   {
    "key": "ivap",
@@ -209,7 +209,7 @@
    "error": "",
    "count": 39,
    "hash": "c6e060ded05ace00",
-   "checkedAt": "2026-12-04T03:44:25.241Z",
+   "checkedAt": "2026-12-04T13:50:21.505Z",
    "changedAt": "2026-11-26T09:01:55.571Z"
   },
   {
@@ -223,7 +223,7 @@
    "error": "",
    "count": 44,
    "hash": "2ea49bf0eb25d87f",
-   "checkedAt": "2026-12-04T03:44:25.241Z",
+   "checkedAt": "2026-12-04T13:50:21.505Z",
    "changedAt": "2026-11-08T09:35:21.464Z"
   },
   {
@@ -236,9 +236,9 @@
    "status": 200,
    "error": "",
    "count": 0,
-   "hash": "d124a75d2211a2b2",
-   "checkedAt": "2026-12-04T03:44:25.241Z",
-   "changedAt": "2026-12-04T03:44:25.241Z"
+   "hash": "84218b2a9917842e",
+   "checkedAt": "2026-12-04T13:50:21.505Z",
+   "changedAt": "2026-12-04T13:50:21.505Z"
   },
   {
    "key": "ctap",
@@ -251,7 +251,7 @@
    "error": "",
    "count": 126,
    "hash": "fb91081aae03f54f",
-   "checkedAt": "2026-12-04T03:44:25.241Z",
+   "checkedAt": "2026-12-04T13:50:21.505Z",
    "changedAt": "2026-12-04T03:44:25.241Z"
   },
   {
@@ -265,7 +265,7 @@
    "error": "",
    "count": 0,
    "hash": "9a327c9e5613dad4",
-   "checkedAt": "2026-12-04T03:44:25.241Z",
+   "checkedAt": "2026-12-04T13:50:21.505Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -279,7 +279,7 @@
    "error": "",
    "count": 0,
    "hash": "2beecb0b24269228",
-   "checkedAt": "2026-12-04T03:44:25.241Z",
+   "checkedAt": "2026-12-04T13:50:21.505Z",
    "changedAt": "2026-12-03T02:49:36.671Z"
   },
   {
@@ -293,14 +293,14 @@
    "error": "",
    "count": 0,
    "hash": "4fc1e1b31acb3425",
-   "checkedAt": "2026-12-04T03:44:25.241Z",
+   "checkedAt": "2026-12-04T13:50:21.505Z",
    "changedAt": "2026-11-22T18:09:02.822Z"
   }
  ],
  "bopv": {
   "yy": "26",
-  "lastNumber": 232,
-  "lastDate": "2026-12-03",
+  "lastNumber": 233,
+  "lastDate": "2026-12-04",
   "filter": 2
  },
  "items": [
@@ -319,6 +319,42 @@
    "literal": "NOTA INFORMATIVA: Resultados pruebas fin de semana del 6 al 8 de noviembre - OPE 23-24-25",
    "summary": "Se informa a las personas aspirantes inscritas en el proceso selectivo de la OPE 2023-2024-2025 que, tras detectar diversos errores en los documentos iniciales, se ha publicado una nueva versión corregida de las baterías de preguntas para las siguientes categorías profesionales: Cirugía Oral y Maxilofacial Cirugía Torácica Cirugía General y Aparato Digestivo Enfermedades Infecciosas Los nuevos archivos ya se…",
    "url": "https://www.osakidetza.euskadi.eus/ope-2023-2024-2025/webosk00-procon/es/#:~:text=Se%20informa%20a%20las%20personas%20aspirantes%20inscritas"
+  },
+  {
+   "id": "comisiones2026-1n43nq3",
+   "src": "comisiones2026",
+   "process": "Comisiones de servicios",
+   "kind": "Solicitud / inscripción",
+   "title": "Diplomado/a en Nutrición Humana y Dietética",
+   "org": "OSI Araba",
+   "categories": [
+    "Diplomado/a en Nutrición Humana y Dietética"
+   ],
+   "published": "2026-12-07",
+   "start": "2026-12-07",
+   "end": "2027-01-07",
+   "estimated": false,
+   "literal": "Plazo de presentación de solicitudes: abierto desde el 07/12/2026 hasta el 07/01/2027, ambos inclusive.",
+   "summary": "DIPLOMADO/A EN NUTRICIÓN HUMANA Y DIETÉTICA - OSI ARABA - Plazo de presentación de solicitudes: abierto desde el 07/12/2026 hasta el 07/01/2027, ambos inclusive.",
+   "url": "https://www.osakidetza.euskadi.eus/comisiones-servicios-2026/webosk00-procon/es/adjuntos/261204_C_SERV_PIT_DIPLOM_DIET_Y_NUTRI_OSI_ARABA.pdf"
+  },
+  {
+   "id": "jefaturas2026-8z8ju1",
+   "src": "jefaturas2026",
+   "process": "Jefaturas (concurso de méritos)",
+   "kind": "Recurso de alzada",
+   "title": "Jefe/a de Sección Sanitaria en la Unidad de Cronicidad y Fin de Vida · Nombramiento",
+   "org": "Dirección General",
+   "categories": [
+    "Jefe/a de Sección Sanitaria en la Unidad de Cronicidad y Fin de Vida"
+   ],
+   "published": "2026-12-05",
+   "start": "2026-12-05",
+   "end": "2027-01-04",
+   "estimated": false,
+   "literal": "Plazo para presentar recursos de alzada: abierto desde el 05/12/2026 hasta el 04/01/2027, ambos inclusive.",
+   "summary": "JEFE/A DE SECCIÓN SANITARIA EN LA UNIDAD DE CRONICIDAD Y FIN DE VIDA - NOMBRAMIENTO - DIRECCIÓN GENERAL - Plazo para presentar recursos de alzada: abierto desde el 05/12/2026 hasta el 04/01/2027, ambos inclusive.",
+   "url": "https://www.osakidetza.euskadi.eus/convocatorias-jefaturas-2026/webosk00-procon/es/adjuntos/260825_CONC_J_SEC_CRONIC_DIR_GRAL_NOMBR_a.pdf"
   },
   {
    "id": "jefaturas2026-1sq25v8",
