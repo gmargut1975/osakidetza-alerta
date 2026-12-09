@@ -1,6 +1,6 @@
 {
  "version": 2,
- "checkedAt": "2026-12-09T04:27:15.335Z",
+ "checkedAt": "2026-12-09T18:12:17.409Z",
  "sources": [
   {
    "key": "comisiones2026",
@@ -13,7 +13,7 @@
    "error": "",
    "count": 174,
    "hash": "ab30e51aa4d1dea8",
-   "checkedAt": "2026-12-09T04:27:15.335Z",
+   "checkedAt": "2026-12-09T18:12:17.409Z",
    "changedAt": "2026-12-04T13:50:21.505Z"
   },
   {
@@ -27,7 +27,7 @@
    "error": "",
    "count": 132,
    "hash": "77f324c1858c86af",
-   "checkedAt": "2026-12-09T04:27:15.335Z",
+   "checkedAt": "2026-12-09T18:12:17.409Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -40,9 +40,9 @@
    "status": 200,
    "error": "",
    "count": 557,
-   "hash": "37630001275ced08",
-   "checkedAt": "2026-12-09T04:27:15.335Z",
-   "changedAt": "2026-12-04T13:50:21.505Z"
+   "hash": "0efb17a67ed54816",
+   "checkedAt": "2026-12-09T18:12:17.409Z",
+   "changedAt": "2026-12-09T18:12:17.409Z"
   },
   {
    "key": "jefaturas2025",
@@ -55,7 +55,7 @@
    "error": "",
    "count": 479,
    "hash": "66143b22347640ab",
-   "checkedAt": "2026-12-09T04:27:15.335Z",
+   "checkedAt": "2026-12-09T18:12:17.409Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -69,7 +69,7 @@
    "error": "",
    "count": 30,
    "hash": "eb07d21ecb1d9061",
-   "checkedAt": "2026-12-09T04:27:15.335Z",
+   "checkedAt": "2026-12-09T18:12:17.409Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -83,7 +83,7 @@
    "error": "",
    "count": 54,
    "hash": "a304df315c59aa2c",
-   "checkedAt": "2026-12-09T04:27:15.335Z",
+   "checkedAt": "2026-12-09T18:12:17.409Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -97,7 +97,7 @@
    "error": "",
    "count": 86,
    "hash": "0340e2e1e4fe3f7a",
-   "checkedAt": "2026-12-09T04:27:15.335Z",
+   "checkedAt": "2026-12-09T18:12:17.409Z",
    "changedAt": "2026-12-03T02:49:36.671Z"
   },
   {
@@ -111,7 +111,7 @@
    "error": "",
    "count": 271,
    "hash": "fd5348a4c59258f4",
-   "checkedAt": "2026-12-09T04:27:15.335Z",
+   "checkedAt": "2026-12-09T18:12:17.409Z",
    "changedAt": "2026-12-04T03:44:25.241Z"
   },
   {
@@ -123,10 +123,10 @@
    "ok": true,
    "status": 200,
    "error": "",
-   "count": 23,
-   "hash": "afd3fc4e243e9667",
-   "checkedAt": "2026-12-09T04:27:15.335Z",
-   "changedAt": "2026-12-03T02:49:36.671Z"
+   "count": 24,
+   "hash": "2fe52135e1ae2e89",
+   "checkedAt": "2026-12-09T18:12:17.409Z",
+   "changedAt": "2026-12-09T18:12:17.409Z"
   },
   {
    "key": "ope2022",
@@ -139,7 +139,7 @@
    "error": "",
    "count": 83,
    "hash": "a6baac4fb1fc60c0",
-   "checkedAt": "2026-12-09T04:27:15.335Z",
+   "checkedAt": "2026-12-09T18:12:17.409Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -153,7 +153,7 @@
    "error": "",
    "count": 164,
    "hash": "6f0586c40b65c8fe",
-   "checkedAt": "2026-12-09T04:27:15.335Z",
+   "checkedAt": "2026-12-09T18:12:17.409Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -167,7 +167,7 @@
    "error": "",
    "count": 21,
    "hash": "ff9210a812239484",
-   "checkedAt": "2026-12-09T04:27:15.335Z",
+   "checkedAt": "2026-12-09T18:12:17.409Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -181,7 +181,7 @@
    "error": "",
    "count": 3,
    "hash": "3ff1c551e57dff5d",
-   "checkedAt": "2026-12-09T04:27:15.335Z",
+   "checkedAt": "2026-12-09T18:12:17.409Z",
    "changedAt": "2026-10-28T14:42:46.786Z"
   },
   {
@@ -195,7 +195,7 @@
    "error": "",
    "count": 0,
    "hash": "6e896a9e7badf5d5",
-   "checkedAt": "2026-12-09T04:27:15.335Z",
+   "checkedAt": "2026-12-09T18:12:17.409Z",
    "changedAt": "2026-12-07T22:19:02.202Z"
   },
   {
@@ -209,7 +209,7 @@
    "error": "",
    "count": 39,
    "hash": "c6e060ded05ace00",
-   "checkedAt": "2026-12-09T04:27:15.335Z",
+   "checkedAt": "2026-12-09T18:12:17.409Z",
    "changedAt": "2026-11-26T09:01:55.571Z"
   },
   {
@@ -223,7 +223,7 @@
    "error": "",
    "count": 44,
    "hash": "2ea49bf0eb25d87f",
-   "checkedAt": "2026-12-09T04:27:15.335Z",
+   "checkedAt": "2026-12-09T18:12:17.409Z",
    "changedAt": "2026-11-08T09:35:21.464Z"
   },
   {
@@ -236,9 +236,9 @@
    "status": 200,
    "error": "",
    "count": 0,
-   "hash": "0d4e88d270e9213d",
-   "checkedAt": "2026-12-09T04:27:15.335Z",
-   "changedAt": "2026-12-07T08:47:09.668Z"
+   "hash": "bfb2b7d93f5db511",
+   "checkedAt": "2026-12-09T18:12:17.409Z",
+   "changedAt": "2026-12-09T18:12:17.409Z"
   },
   {
    "key": "ctap",
@@ -251,7 +251,7 @@
    "error": "",
    "count": 126,
    "hash": "fb91081aae03f54f",
-   "checkedAt": "2026-12-09T04:27:15.335Z",
+   "checkedAt": "2026-12-09T18:12:17.409Z",
    "changedAt": "2026-12-08T07:47:24.870Z"
   },
   {
@@ -265,7 +265,7 @@
    "error": "",
    "count": 0,
    "hash": "9a327c9e5613dad4",
-   "checkedAt": "2026-12-09T04:27:15.335Z",
+   "checkedAt": "2026-12-09T18:12:17.409Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -279,7 +279,7 @@
    "error": "",
    "count": 0,
    "hash": "2beecb0b24269228",
-   "checkedAt": "2026-12-09T04:27:15.335Z",
+   "checkedAt": "2026-12-09T18:12:17.409Z",
    "changedAt": "2026-12-03T02:49:36.671Z"
   },
   {
@@ -292,15 +292,15 @@
    "status": 200,
    "error": "",
    "count": 0,
-   "hash": "4fc1e1b31acb3425",
-   "checkedAt": "2026-12-09T04:27:15.335Z",
-   "changedAt": "2026-11-22T18:09:02.822Z"
+   "hash": "62171bd5c058d22d",
+   "checkedAt": "2026-12-09T18:12:17.409Z",
+   "changedAt": "2026-12-09T18:12:17.409Z"
   }
  ],
  "bopv": {
   "yy": "26",
-  "lastNumber": 234,
-  "lastDate": "2026-12-07",
+  "lastNumber": 235,
+  "lastDate": "2026-12-09",
   "filter": 2
  },
  "items": [
@@ -319,6 +319,28 @@
    "literal": "NOTA INFORMATIVA: Resultados pruebas fin de semana del 6 al 8 de noviembre - OPE 23-24-25",
    "summary": "Se informa a las personas aspirantes inscritas en el proceso selectivo de la OPE 2023-2024-2025 que, tras detectar diversos errores en los documentos iniciales, se ha publicado una nueva versión corregida de las baterías de preguntas para las siguientes categorías profesionales: Cirugía Oral y Maxilofacial Cirugía Torácica Cirugía General y Aparato Digestivo Enfermedades Infecciosas Los nuevos archivos ya se…",
    "url": "https://www.osakidetza.euskadi.eus/ope-2023-2024-2025/webosk00-procon/es/#:~:text=Se%20informa%20a%20las%20personas%20aspirantes%20inscritas"
+  },
+  {
+   "id": "ope2325-lz1yvw",
+   "src": "ope2325",
+   "process": "OPE 2023-2024-2025",
+   "kind": "Reclamación",
+   "title": "OPE 2023-2024-2025: Publicación Relación Aprobados",
+   "org": "",
+   "categories": [
+    "Técnico/a Superior Económico/a",
+    "Técnico/a Superior Organización",
+    "Técnico/a Medio Administración y Gestión",
+    "Trabajador/a Social",
+    "Técnico/a Especialista Radiodiagnóstico"
+   ],
+   "published": "2026-12-09",
+   "start": "2026-12-10",
+   "end": "2026-12-23",
+   "estimated": false,
+   "literal": "El plazo para la presentación de reclamaciones contra las referidas resoluciones se extenderá desde el día 10 de diciembre hasta el 23 de diciembre de 2026, ambos incluidos, debiendo utilizar la aplicación disponible en la web de OPE 2023-2024-2025.",
+   "summary": "Hoy, día 9 de diciembre de 2026, está prevista la publicación en la web OPE 2023-2024-2025 las Resoluciones que contienen la Relación de aprobados correspondientes a las siguientes categorías: · TÉCNICO/A SUPERIOR ECONÓMICO/A · TÉCNICO/A SUPERIOR ORGANIZACIÓN · TÉCNICO/A MEDIO ADMINISTRACIÓN Y GESTIÓN · TRABAJADOR/A SOCIAL · TÉCNICO/A ESPECIALISTA RADIODIAGNÓSTICO El plazo para la presentación de reclamaciones…",
+   "url": "https://www.osakidetza.euskadi.eus/ope-2023-2024-2025/webosk00-procon/es/#:~:text=Hoy%2C%20d%C3%ADa%209%20de%20diciembre%20de%202026"
   },
   {
    "id": "comisiones2026-1n43nq3",
