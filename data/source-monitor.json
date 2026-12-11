@@ -1,6 +1,6 @@
 {
  "version": 2,
- "checkedAt": "2026-12-10T07:46:20.734Z",
+ "checkedAt": "2026-12-11T00:53:50.461Z",
  "sources": [
   {
    "key": "comisiones2026",
@@ -13,7 +13,7 @@
    "error": "",
    "count": 174,
    "hash": "ab30e51aa4d1dea8",
-   "checkedAt": "2026-12-10T07:46:20.734Z",
+   "checkedAt": "2026-12-11T00:53:50.461Z",
    "changedAt": "2026-12-04T13:50:21.505Z"
   },
   {
@@ -27,7 +27,7 @@
    "error": "",
    "count": 132,
    "hash": "77f324c1858c86af",
-   "checkedAt": "2026-12-10T07:46:20.734Z",
+   "checkedAt": "2026-12-11T00:53:50.461Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -39,10 +39,10 @@
    "ok": true,
    "status": 200,
    "error": "",
-   "count": 557,
-   "hash": "0efb17a67ed54816",
-   "checkedAt": "2026-12-10T07:46:20.734Z",
-   "changedAt": "2026-12-09T18:12:17.409Z"
+   "count": 558,
+   "hash": "9630321806fe5fc4",
+   "checkedAt": "2026-12-11T00:53:50.461Z",
+   "changedAt": "2026-12-11T00:53:50.461Z"
   },
   {
    "key": "jefaturas2025",
@@ -55,7 +55,7 @@
    "error": "",
    "count": 479,
    "hash": "66143b22347640ab",
-   "checkedAt": "2026-12-10T07:46:20.734Z",
+   "checkedAt": "2026-12-11T00:53:50.461Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -69,7 +69,7 @@
    "error": "",
    "count": 30,
    "hash": "eb07d21ecb1d9061",
-   "checkedAt": "2026-12-10T07:46:20.734Z",
+   "checkedAt": "2026-12-11T00:53:50.461Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -83,7 +83,7 @@
    "error": "",
    "count": 54,
    "hash": "a304df315c59aa2c",
-   "checkedAt": "2026-12-10T07:46:20.734Z",
+   "checkedAt": "2026-12-11T00:53:50.461Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -97,7 +97,7 @@
    "error": "",
    "count": 86,
    "hash": "0340e2e1e4fe3f7a",
-   "checkedAt": "2026-12-10T07:46:20.734Z",
+   "checkedAt": "2026-12-11T00:53:50.461Z",
    "changedAt": "2026-12-03T02:49:36.671Z"
   },
   {
@@ -111,7 +111,7 @@
    "error": "",
    "count": 271,
    "hash": "fd5348a4c59258f4",
-   "checkedAt": "2026-12-10T07:46:20.734Z",
+   "checkedAt": "2026-12-11T00:53:50.461Z",
    "changedAt": "2026-12-04T03:44:25.241Z"
   },
   {
@@ -123,10 +123,10 @@
    "ok": true,
    "status": 200,
    "error": "",
-   "count": 24,
-   "hash": "2fe52135e1ae2e89",
-   "checkedAt": "2026-12-10T07:46:20.734Z",
-   "changedAt": "2026-12-09T18:12:17.409Z"
+   "count": 25,
+   "hash": "f2998735f69f375a",
+   "checkedAt": "2026-12-11T00:53:50.461Z",
+   "changedAt": "2026-12-11T00:53:50.461Z"
   },
   {
    "key": "ope2022",
@@ -139,7 +139,7 @@
    "error": "",
    "count": 83,
    "hash": "a6baac4fb1fc60c0",
-   "checkedAt": "2026-12-10T07:46:20.734Z",
+   "checkedAt": "2026-12-11T00:53:50.461Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -153,7 +153,7 @@
    "error": "",
    "count": 164,
    "hash": "6f0586c40b65c8fe",
-   "checkedAt": "2026-12-10T07:46:20.734Z",
+   "checkedAt": "2026-12-11T00:53:50.461Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -167,7 +167,7 @@
    "error": "",
    "count": 21,
    "hash": "ff9210a812239484",
-   "checkedAt": "2026-12-10T07:46:20.734Z",
+   "checkedAt": "2026-12-11T00:53:50.461Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -181,7 +181,7 @@
    "error": "",
    "count": 3,
    "hash": "3ff1c551e57dff5d",
-   "checkedAt": "2026-12-10T07:46:20.734Z",
+   "checkedAt": "2026-12-11T00:53:50.461Z",
    "changedAt": "2026-10-28T14:42:46.786Z"
   },
   {
@@ -195,7 +195,7 @@
    "error": "",
    "count": 0,
    "hash": "6e896a9e7badf5d5",
-   "checkedAt": "2026-12-10T07:46:20.734Z",
+   "checkedAt": "2026-12-11T00:53:50.461Z",
    "changedAt": "2026-12-07T22:19:02.202Z"
   },
   {
@@ -209,7 +209,7 @@
    "error": "",
    "count": 39,
    "hash": "c6e060ded05ace00",
-   "checkedAt": "2026-12-10T07:46:20.734Z",
+   "checkedAt": "2026-12-11T00:53:50.461Z",
    "changedAt": "2026-11-26T09:01:55.571Z"
   },
   {
@@ -223,7 +223,7 @@
    "error": "",
    "count": 44,
    "hash": "2ea49bf0eb25d87f",
-   "checkedAt": "2026-12-10T07:46:20.734Z",
+   "checkedAt": "2026-12-11T00:53:50.461Z",
    "changedAt": "2026-11-08T09:35:21.464Z"
   },
   {
@@ -235,9 +235,9 @@
    "ok": true,
    "status": 200,
    "error": "",
-   "count": 2,
+   "count": 0,
    "hash": "ed7c4e61f3114a93",
-   "checkedAt": "2026-12-10T07:46:20.734Z",
+   "checkedAt": "2026-12-11T00:53:50.461Z",
    "changedAt": "2026-12-10T07:46:20.734Z"
   },
   {
@@ -246,12 +246,12 @@
    "process": "Traslados",
    "type": "ctap",
    "url": "https://hh-sp.osakidetza.eus/B96/home_usuario_publico.xhtml",
-   "ok": true,
-   "status": 200,
-   "error": "",
-   "count": 126,
+   "ok": false,
+   "status": 0,
+   "error": "page.waitForURL: Timeout 60000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n====================",
+   "count": 0,
    "hash": "fb91081aae03f54f",
-   "checkedAt": "2026-12-10T07:46:20.734Z",
+   "checkedAt": "2026-12-11T00:53:50.461Z",
    "changedAt": "2026-12-08T07:47:24.870Z"
   },
   {
@@ -265,7 +265,7 @@
    "error": "",
    "count": 0,
    "hash": "9a327c9e5613dad4",
-   "checkedAt": "2026-12-10T07:46:20.734Z",
+   "checkedAt": "2026-12-11T00:53:50.461Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -279,7 +279,7 @@
    "error": "",
    "count": 0,
    "hash": "2beecb0b24269228",
-   "checkedAt": "2026-12-10T07:46:20.734Z",
+   "checkedAt": "2026-12-11T00:53:50.461Z",
    "changedAt": "2026-12-03T02:49:36.671Z"
   },
   {
@@ -293,7 +293,7 @@
    "error": "",
    "count": 0,
    "hash": "62171bd5c058d22d",
-   "checkedAt": "2026-12-10T07:46:20.734Z",
+   "checkedAt": "2026-12-11T00:53:50.461Z",
    "changedAt": "2026-12-09T18:12:17.409Z"
   }
  ],
@@ -319,6 +319,24 @@
    "literal": "NOTA INFORMATIVA: Resultados pruebas fin de semana del 6 al 8 de noviembre - OPE 23-24-25",
    "summary": "Se informa a las personas aspirantes inscritas en el proceso selectivo de la OPE 2023-2024-2025 que, tras detectar diversos errores en los documentos iniciales, se ha publicado una nueva versión corregida de las baterías de preguntas para las siguientes categorías profesionales: Cirugía Oral y Maxilofacial Cirugía Torácica Cirugía General y Aparato Digestivo Enfermedades Infecciosas Los nuevos archivos ya se…",
    "url": "https://www.osakidetza.euskadi.eus/ope-2023-2024-2025/webosk00-procon/es/#:~:text=Se%20informa%20a%20las%20personas%20aspirantes%20inscritas"
+  },
+  {
+   "id": "jefaturas2026-1p0ty4o",
+   "src": "jefaturas2026",
+   "process": "Jefaturas (concurso de méritos)",
+   "kind": "Alegaciones",
+   "title": "Jefe/a de Servicio Sanitario (Dirección de Asistencia Sanitaria) · Lista Provisional",
+   "org": "Dirección General",
+   "categories": [
+    "Jefe/a de Servicio Sanitario"
+   ],
+   "published": "2026-12-11",
+   "start": "2026-12-11",
+   "end": "2026-12-24",
+   "estimated": false,
+   "literal": "Plazo para presentar alegaciones: abierto desde el 11/12/2026 hasta el 24/12/2026, ambos inclusive.",
+   "summary": "JEFE/A DE SERVICIO SANITARIO (DIRECCIÓN DE ASISTENCIA SANITARIA) - DIRECCIÓN GENERAL - Lista Provisional - Plazo para presentar alegaciones: abierto desde el 11/12/2026 hasta el 24/12/2026, ambos inclusive.",
+   "url": "https://www.osakidetza.euskadi.eus/convocatorias-jefaturas-2026/webosk00-procon/es/adjuntos/261102_CONC_J_SERV_ASIST_SANIT_DIR_GRAL_L_PROV_a.pdf"
   },
   {
    "id": "bopv-1yqjfdz",
@@ -355,6 +373,53 @@
    "literal": "Séptimo.– Al amparo de lo establecido en la base 9.8 del Acuerdo de 27 de noviembre de 2019, del Consejo de Administración de Osakidetza-Servicio vasco de salud, contra esta Resolución podrá interponerse recurso de alzada ante el Consejo de Administración de Osakidetza-Servicio vasco de salud en el plazo de un mes a contar desde el día siguiente a su publicación en el BOPV. (fecha final calculada: un mes desde el día siguiente a la publicación; compruébala en la resolución).",
    "summary": "RESOLUCIÓN 1871/2026, de 16 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se hacen públicas las relaciones de personas admitidas y excluidas y se procede a la asignación definitiva de destinos convocados en el ciclo de octubre 2025 del concurso de traslados abierto y permanente de la categoría/puesto funcional de técnico/a superior de normalización de euskera del grupo…",
    "url": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2026/12/2605256a.shtml"
+  },
+  {
+   "id": "ope2325-1x5vuq4",
+   "src": "ope2325",
+   "process": "OPE 2023-2024-2025",
+   "kind": "Reclamación",
+   "title": "OPE 2023-2024-2025: Publicación Relaciones Provisionales de Admitidos y Excluidos (Fase III)",
+   "org": "",
+   "categories": [
+    "F.E. Médico/a Alergología",
+    "F.E. Médico/a Anatomía Patológica",
+    "F.E. Médico/a Anestesiología y Reanimación",
+    "F.E. Médico/a Angiología y Cirugía Vascular",
+    "F.E. Médico/a Aparato Digestivo",
+    "F.E. Médico/a Cirugía General y Aparato Digestivo",
+    "F.E. Médico/a Cirugía Oral y Maxilofacial",
+    "F.E. Médico/a Cirugía Ortopédica y Traumatología",
+    "F.E. Médico/a Cirugía Pediátrica",
+    "F.E. Médico/a Cirugía Plástica, Estética y Reparadora",
+    "F.E. Médico/a Cirugía Torácica",
+    "F.E. Médico/a Cuidados Paliativos",
+    "F.E. Médico/a de Familia - EAP",
+    "F.E. Médico/a Dermatología, Medicina Quirúrgica y Venereología",
+    "F.E. Médico/a Endocrinología y Nutrición",
+    "F.E. Médico/a Enfermedades Infecciosas",
+    "F.E. Médico/a Hematología y Hemoterapia",
+    "F.E. Médico/a Hospitalización a Domicilio",
+    "F.E. Médico/a Medicina del Trabajo",
+    "F.E. Médico/a Medicina Intensiva",
+    "F.E. Médico/a Medicina Interna",
+    "F.E. Médico/a Medicina Nuclear",
+    "F.E. Médico/a Medicina Preventiva y Salud Pública",
+    "F.E. Médico/a Nefrología",
+    "F.E. Médico/a Neumología",
+    "F.E. Médico/a Neurocirugía",
+    "F.E. Médico/a Neurofisiología Clínica",
+    "F.E. Médico/a Neurología",
+    "F.E. Médico/a Obstetricia y Ginecología",
+    "F.E. Médico/a Oftalmología"
+   ],
+   "published": "2026-12-10",
+   "start": "2026-12-11",
+   "end": "2026-12-24",
+   "estimated": false,
+   "literal": "El plazo para presentar reclamación contra las resoluciones indicadas se extiende desde el día 11 de diciembre de 2026 hasta el día 24 de diciembre de 2026, ambos incluidos, debiendo utilizar la aplicación disponible en la web OPE 2023-2024-2025.",
+   "summary": "Hoy, día 10 de diciembre de 2026, está prevista la publicación en la web OPE 2023-2024-2025 las Resoluciones que contienen la Relación provisional de personas admitidas y excluidas correspondientes a las siguientes categorías: F.E. MÉDICO/A ALERGOLOGÍA F.E. MÉDICO/A ANATOMÍA PATOLÓGICA F.E. MÉDICO/A ANESTESIOLOGÍA Y REANIMACIÓN F.E. MÉDICO/A ANGIOLOGÍA Y CIRUGÍA VASCULAR F.E. MÉDICO/A APARATO DIGESTIVO F.E. MÉDICO/A…",
+   "url": "https://www.osakidetza.euskadi.eus/ope-2023-2024-2025/webosk00-procon/es/#:~:text=Hoy%2C%20d%C3%ADa%2010%20de%20diciembre%20de%202026"
   },
   {
    "id": "ope2325-lz1yvw",
@@ -51971,29 +52036,6 @@
    "literal": "El plazo para la elección de destinos por parte de las personas incluidas en el anexo I (aspirantes con opción a destino) de las referidas resoluciones se extenderá desde el día 27 de noviembre hasta el día 11 de diciembre de 2024, ambos incluidos. En el mismo plazo las personas interesadas podrán presentar reclamación contra las resoluciones indicadas,…",
    "summary": "En relación con la publicación de las Resoluciones que contienen la relación provisional de aspirantes correspondientes a OPE Estabilización se remite esta información: Con fecha 26 de noviembre de 2024 se ha publicado en la web OPE 20, 21, 22 y Estabilización de las Resoluciones que contienen la relación provisional de aspirantes correspondientes a las siguientes categorías: FT FARMACÉUTICO/A DIPLOMADO/A LOGOPEDIA…",
    "url": "https://www.osakidetza.euskadi.eus/ope-estabilizacion/webosk00-procon/es/#:~:text=Con%20fecha%2026%20de%20noviembre%20de%202024"
-  },
-  {
-   "id": "opeEstabilizacion-1mj49ym",
-   "src": "opeEstabilizacion",
-   "process": "OPE Estabilización",
-   "kind": "Reclamación",
-   "title": "OPE Estabilización: Publicación Web Resoluciones Relaciones Provisionales de Aspirantes (V)",
-   "org": "",
-   "categories": [
-    "FEM Hematología y Hemoterapia",
-    "FEM Pediatria - EAP",
-    "FEM Radiodiagnóstico",
-    "FEM UGS",
-    "Ft Odontólogo/a",
-    "Téc. Sup. Normalización de Euskera"
-   ],
-   "published": "2024-11-25",
-   "start": "2024-11-26",
-   "end": "2024-12-10",
-   "estimated": false,
-   "literal": "El plazo para la elección de destinos por parte de las personas incluidas en el anexo I (aspirantes con opción a destino) de las referidas resoluciones se extenderá desde el día 26 de noviembre hasta el día 10 de diciembre de 2024, ambos incluidos. En el mismo plazo las personas interesadas podrán presentar reclamación contra las resoluciones indicadas,…",
-   "summary": "En relación con la publicación de las Resoluciones que contienen la relación provisionales de aspirantes correspondientes a OPE Estabilización se remite esta información: El día 25 de noviembre de 2024 está prevista la publicación en la web OPE 20, 21, 22 y Estabilización de las Resoluciones que contienen la relación provisional de aspirantes correspondientes a las siguientes categorías: FEM HEMATOLOGÍA Y…",
-   "url": "https://www.osakidetza.euskadi.eus/ope-estabilizacion/webosk00-procon/es/#:~:text=El%20d%C3%ADa%2025%20de%20noviembre%20de%202024"
   }
  ]
 }
