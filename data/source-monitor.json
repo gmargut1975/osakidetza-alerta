@@ -1,6 +1,6 @@
 {
  "version": 2,
- "checkedAt": "2026-12-11T15:58:47.372Z",
+ "checkedAt": "2026-12-12T08:00:36.971Z",
  "sources": [
   {
    "key": "comisiones2026",
@@ -13,7 +13,7 @@
    "error": "",
    "count": 174,
    "hash": "ab30e51aa4d1dea8",
-   "checkedAt": "2026-12-11T15:58:47.372Z",
+   "checkedAt": "2026-12-12T08:00:36.971Z",
    "changedAt": "2026-12-04T13:50:21.505Z"
   },
   {
@@ -27,7 +27,7 @@
    "error": "",
    "count": 132,
    "hash": "77f324c1858c86af",
-   "checkedAt": "2026-12-11T15:58:47.372Z",
+   "checkedAt": "2026-12-12T08:00:36.971Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -41,7 +41,7 @@
    "error": "",
    "count": 560,
    "hash": "37c34ad8afe4aef5",
-   "checkedAt": "2026-12-11T15:58:47.372Z",
+   "checkedAt": "2026-12-12T08:00:36.971Z",
    "changedAt": "2026-12-11T15:58:47.372Z"
   },
   {
@@ -55,7 +55,7 @@
    "error": "",
    "count": 479,
    "hash": "66143b22347640ab",
-   "checkedAt": "2026-12-11T15:58:47.372Z",
+   "checkedAt": "2026-12-12T08:00:36.971Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -69,7 +69,7 @@
    "error": "",
    "count": 30,
    "hash": "eb07d21ecb1d9061",
-   "checkedAt": "2026-12-11T15:58:47.372Z",
+   "checkedAt": "2026-12-12T08:00:36.971Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -83,7 +83,7 @@
    "error": "",
    "count": 54,
    "hash": "a304df315c59aa2c",
-   "checkedAt": "2026-12-11T15:58:47.372Z",
+   "checkedAt": "2026-12-12T08:00:36.971Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -97,7 +97,7 @@
    "error": "",
    "count": 87,
    "hash": "2d79f81ca3f5dd5c",
-   "checkedAt": "2026-12-11T15:58:47.372Z",
+   "checkedAt": "2026-12-12T08:00:36.971Z",
    "changedAt": "2026-12-11T15:58:47.372Z"
   },
   {
@@ -109,10 +109,10 @@
    "ok": true,
    "status": 200,
    "error": "",
-   "count": 271,
-   "hash": "fd5348a4c59258f4",
-   "checkedAt": "2026-12-11T15:58:47.372Z",
-   "changedAt": "2026-12-04T03:44:25.241Z"
+   "count": 272,
+   "hash": "0b0622c5175720de",
+   "checkedAt": "2026-12-12T08:00:36.971Z",
+   "changedAt": "2026-12-12T08:00:36.971Z"
   },
   {
    "key": "ope2325",
@@ -125,7 +125,7 @@
    "error": "",
    "count": 25,
    "hash": "f2998735f69f375a",
-   "checkedAt": "2026-12-11T15:58:47.372Z",
+   "checkedAt": "2026-12-12T08:00:36.971Z",
    "changedAt": "2026-12-11T00:53:50.461Z"
   },
   {
@@ -139,7 +139,7 @@
    "error": "",
    "count": 83,
    "hash": "a6baac4fb1fc60c0",
-   "checkedAt": "2026-12-11T15:58:47.372Z",
+   "checkedAt": "2026-12-12T08:00:36.971Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -153,7 +153,7 @@
    "error": "",
    "count": 164,
    "hash": "6f0586c40b65c8fe",
-   "checkedAt": "2026-12-11T15:58:47.372Z",
+   "checkedAt": "2026-12-12T08:00:36.971Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -167,7 +167,7 @@
    "error": "",
    "count": 21,
    "hash": "ff9210a812239484",
-   "checkedAt": "2026-12-11T15:58:47.372Z",
+   "checkedAt": "2026-12-12T08:00:36.971Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -181,7 +181,7 @@
    "error": "",
    "count": 3,
    "hash": "3ff1c551e57dff5d",
-   "checkedAt": "2026-12-11T15:58:47.372Z",
+   "checkedAt": "2026-12-12T08:00:36.971Z",
    "changedAt": "2026-10-28T14:42:46.786Z"
   },
   {
@@ -195,7 +195,7 @@
    "error": "",
    "count": 0,
    "hash": "6e896a9e7badf5d5",
-   "checkedAt": "2026-12-11T15:58:47.372Z",
+   "checkedAt": "2026-12-12T08:00:36.971Z",
    "changedAt": "2026-12-07T22:19:02.202Z"
   },
   {
@@ -209,7 +209,7 @@
    "error": "",
    "count": 39,
    "hash": "c6e060ded05ace00",
-   "checkedAt": "2026-12-11T15:58:47.372Z",
+   "checkedAt": "2026-12-12T08:00:36.971Z",
    "changedAt": "2026-11-26T09:01:55.571Z"
   },
   {
@@ -223,7 +223,7 @@
    "error": "",
    "count": 44,
    "hash": "2ea49bf0eb25d87f",
-   "checkedAt": "2026-12-11T15:58:47.372Z",
+   "checkedAt": "2026-12-12T08:00:36.971Z",
    "changedAt": "2026-11-08T09:35:21.464Z"
   },
   {
@@ -237,7 +237,7 @@
    "error": "",
    "count": 0,
    "hash": "75a70ad41f0c8a3e",
-   "checkedAt": "2026-12-11T15:58:47.372Z",
+   "checkedAt": "2026-12-12T08:00:36.971Z",
    "changedAt": "2026-12-11T15:58:47.372Z"
   },
   {
@@ -251,7 +251,7 @@
    "error": "",
    "count": 127,
    "hash": "8cd4ee5938a62974",
-   "checkedAt": "2026-12-11T15:58:47.372Z",
+   "checkedAt": "2026-12-12T08:00:36.971Z",
    "changedAt": "2026-12-11T15:58:47.372Z"
   },
   {
@@ -265,7 +265,7 @@
    "error": "",
    "count": 0,
    "hash": "9a327c9e5613dad4",
-   "checkedAt": "2026-12-11T15:58:47.372Z",
+   "checkedAt": "2026-12-12T08:00:36.971Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -279,7 +279,7 @@
    "error": "",
    "count": 0,
    "hash": "2beecb0b24269228",
-   "checkedAt": "2026-12-11T15:58:47.372Z",
+   "checkedAt": "2026-12-12T08:00:36.971Z",
    "changedAt": "2026-12-03T02:49:36.671Z"
   },
   {
@@ -293,7 +293,7 @@
    "error": "",
    "count": 0,
    "hash": "62171bd5c058d22d",
-   "checkedAt": "2026-12-11T15:58:47.372Z",
+   "checkedAt": "2026-12-12T08:00:36.971Z",
    "changedAt": "2026-12-09T18:12:17.409Z"
   }
  ],
@@ -390,7 +390,11 @@
    "estimated": false,
    "literal": "Plazo para interponer recurso de alzada hasta el 11 de enero de 2027 (inclusive).",
    "summary": "Hoy, día 11 de diciembre de 2026, está prevista la publicación de las Listas de contratación temporal de la siguiente categoría/puesto funcional actualizadas tras la rectificación de los errores detectados: OFICIAL MANTENIMIENTO INSTALACIONES Plazo para interponer recurso de alzada hasta el 11 de enero de 2027 (inclusive).",
-   "url": "https://www.osakidetza.euskadi.eus/contratacion-temporal/webosk00-procon/es/#:~:text=Hoy%2C%20d%C3%ADa%2011%20de%20diciembre%20de%202026"
+   "url": "https://www.osakidetza.euskadi.eus/contratacion-temporal/webosk00-procon/es/#:~:text=Hoy%2C%20d%C3%ADa%2011%20de%20diciembre%20de%202026",
+   "altUrl": "https://lanpoltsa.osakidetza.eus/c28/avisos-generales",
+   "aliases": [
+    "lanpoltsa-4548"
+   ]
   },
   {
    "id": "bopv-1yqjfdz",
@@ -52085,27 +52089,6 @@
    "literal": "El plazo para la elección de destinos por parte de las personas incluidas en el anexo I (aspirantes con opción a destino) de las referidas resoluciones se extenderá desde el día 28 de noviembre hasta el día 12 de diciembre de 2024, ambos incluidos. En el mismo plazo las personas interesadas podrán presentar reclamación contra las resoluciones indicadas,…",
    "summary": "En relación con la publicación de las Resoluciones que contienen la relación provisional de aspirantes correspondientes a OPE Estabilización se remite esta información: Con fecha 27 de noviembre de 2024 se ha publicado en la web OPE 20, 21, 22 y Estabilización de las Resoluciones que contienen la relación provisional de aspirantes correspondientes a las siguientes categorías: FEM DE FAMILIA - EAP TÉC. SUP.…",
    "url": "https://www.osakidetza.euskadi.eus/ope-estabilizacion/webosk00-procon/es/#:~:text=Con%20fecha%2027%20de%20noviembre%20de%202024"
-  },
-  {
-   "id": "opeEstabilizacion-q5nfsp",
-   "src": "opeEstabilizacion",
-   "process": "OPE Estabilización",
-   "kind": "Reclamación",
-   "title": "OPE Estabilización: Publicación Web Resoluciones Relaciones Provisionales de Aspirantes (VI)",
-   "org": "",
-   "categories": [
-    "Ft Farmacéutico/a",
-    "Diplomado/a Logopedia",
-    "Enfermero/a Salud Mental",
-    "Téc. Especialista Documentación Sanitaria"
-   ],
-   "published": "2024-11-26",
-   "start": "2024-11-27",
-   "end": "2024-12-11",
-   "estimated": false,
-   "literal": "El plazo para la elección de destinos por parte de las personas incluidas en el anexo I (aspirantes con opción a destino) de las referidas resoluciones se extenderá desde el día 27 de noviembre hasta el día 11 de diciembre de 2024, ambos incluidos. En el mismo plazo las personas interesadas podrán presentar reclamación contra las resoluciones indicadas,…",
-   "summary": "En relación con la publicación de las Resoluciones que contienen la relación provisional de aspirantes correspondientes a OPE Estabilización se remite esta información: Con fecha 26 de noviembre de 2024 se ha publicado en la web OPE 20, 21, 22 y Estabilización de las Resoluciones que contienen la relación provisional de aspirantes correspondientes a las siguientes categorías: FT FARMACÉUTICO/A DIPLOMADO/A LOGOPEDIA…",
-   "url": "https://www.osakidetza.euskadi.eus/ope-estabilizacion/webosk00-procon/es/#:~:text=Con%20fecha%2026%20de%20noviembre%20de%202024"
   }
  ]
 }
