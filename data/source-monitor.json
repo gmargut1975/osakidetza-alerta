@@ -1,6 +1,6 @@
 {
  "version": 2,
- "checkedAt": "2026-12-17T06:47:08.881Z",
+ "checkedAt": "2026-12-17T13:54:10.146Z",
  "sources": [
   {
    "key": "comisiones2026",
@@ -13,7 +13,7 @@
    "error": "",
    "count": 174,
    "hash": "ab30e51aa4d1dea8",
-   "checkedAt": "2026-12-17T06:47:08.881Z",
+   "checkedAt": "2026-12-17T13:54:10.146Z",
    "changedAt": "2026-12-04T13:50:21.505Z"
   },
   {
@@ -27,7 +27,7 @@
    "error": "",
    "count": 132,
    "hash": "77f324c1858c86af",
-   "checkedAt": "2026-12-17T06:47:08.881Z",
+   "checkedAt": "2026-12-17T13:54:10.146Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -41,7 +41,7 @@
    "error": "",
    "count": 562,
    "hash": "cc30cdeff7058edb",
-   "checkedAt": "2026-12-17T06:47:08.881Z",
+   "checkedAt": "2026-12-17T13:54:10.146Z",
    "changedAt": "2026-12-16T18:32:13.281Z"
   },
   {
@@ -55,7 +55,7 @@
    "error": "",
    "count": 479,
    "hash": "66143b22347640ab",
-   "checkedAt": "2026-12-17T06:47:08.881Z",
+   "checkedAt": "2026-12-17T13:54:10.146Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -69,7 +69,7 @@
    "error": "",
    "count": 30,
    "hash": "eb07d21ecb1d9061",
-   "checkedAt": "2026-12-17T06:47:08.881Z",
+   "checkedAt": "2026-12-17T13:54:10.146Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -83,7 +83,7 @@
    "error": "",
    "count": 54,
    "hash": "a304df315c59aa2c",
-   "checkedAt": "2026-12-17T06:47:08.881Z",
+   "checkedAt": "2026-12-17T13:54:10.146Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -96,9 +96,9 @@
    "status": 200,
    "error": "",
    "count": 87,
-   "hash": "2d79f81ca3f5dd5c",
-   "checkedAt": "2026-12-17T06:47:08.881Z",
-   "changedAt": "2026-12-11T15:58:47.372Z"
+   "hash": "e9864f1c52921284",
+   "checkedAt": "2026-12-17T13:54:10.146Z",
+   "changedAt": "2026-12-17T13:54:10.146Z"
   },
   {
    "key": "lanpoltsa",
@@ -109,10 +109,10 @@
    "ok": true,
    "status": 200,
    "error": "",
-   "count": 273,
-   "hash": "438ca25979877eae",
-   "checkedAt": "2026-12-17T06:47:08.881Z",
-   "changedAt": "2026-12-14T21:52:15.256Z"
+   "count": 276,
+   "hash": "10dc0e9c9bfe69a6",
+   "checkedAt": "2026-12-17T13:54:10.146Z",
+   "changedAt": "2026-12-17T13:54:10.146Z"
   },
   {
    "key": "ope2325",
@@ -125,7 +125,7 @@
    "error": "",
    "count": 25,
    "hash": "f2998735f69f375a",
-   "checkedAt": "2026-12-17T06:47:08.881Z",
+   "checkedAt": "2026-12-17T13:54:10.146Z",
    "changedAt": "2026-12-11T00:53:50.461Z"
   },
   {
@@ -139,7 +139,7 @@
    "error": "",
    "count": 83,
    "hash": "a6baac4fb1fc60c0",
-   "checkedAt": "2026-12-17T06:47:08.881Z",
+   "checkedAt": "2026-12-17T13:54:10.146Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -153,7 +153,7 @@
    "error": "",
    "count": 164,
    "hash": "6f0586c40b65c8fe",
-   "checkedAt": "2026-12-17T06:47:08.881Z",
+   "checkedAt": "2026-12-17T13:54:10.146Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -167,7 +167,7 @@
    "error": "",
    "count": 21,
    "hash": "ff9210a812239484",
-   "checkedAt": "2026-12-17T06:47:08.881Z",
+   "checkedAt": "2026-12-17T13:54:10.146Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -181,7 +181,7 @@
    "error": "",
    "count": 3,
    "hash": "3ff1c551e57dff5d",
-   "checkedAt": "2026-12-17T06:47:08.881Z",
+   "checkedAt": "2026-12-17T13:54:10.146Z",
    "changedAt": "2026-10-28T14:42:46.786Z"
   },
   {
@@ -195,7 +195,7 @@
    "error": "",
    "count": 0,
    "hash": "6e896a9e7badf5d5",
-   "checkedAt": "2026-12-17T06:47:08.881Z",
+   "checkedAt": "2026-12-17T13:54:10.146Z",
    "changedAt": "2026-12-07T22:19:02.202Z"
   },
   {
@@ -209,7 +209,7 @@
    "error": "",
    "count": 39,
    "hash": "c6e060ded05ace00",
-   "checkedAt": "2026-12-17T06:47:08.881Z",
+   "checkedAt": "2026-12-17T13:54:10.146Z",
    "changedAt": "2026-11-26T09:01:55.571Z"
   },
   {
@@ -223,7 +223,7 @@
    "error": "",
    "count": 44,
    "hash": "2ea49bf0eb25d87f",
-   "checkedAt": "2026-12-17T06:47:08.881Z",
+   "checkedAt": "2026-12-17T13:54:10.146Z",
    "changedAt": "2026-11-08T09:35:21.464Z"
   },
   {
@@ -236,9 +236,9 @@
    "status": 200,
    "error": "",
    "count": 0,
-   "hash": "93ec3971133211c4",
-   "checkedAt": "2026-12-17T06:47:08.881Z",
-   "changedAt": "2026-12-16T07:34:43.407Z"
+   "hash": "e4e4e4fb6e899422",
+   "checkedAt": "2026-12-17T13:54:10.146Z",
+   "changedAt": "2026-12-17T13:54:10.146Z"
   },
   {
    "key": "ctap",
@@ -246,12 +246,12 @@
    "process": "Traslados",
    "type": "ctap",
    "url": "https://hh-sp.osakidetza.eus/B96/home_usuario_publico.xhtml",
-   "ok": true,
-   "status": 200,
-   "error": "",
-   "count": 129,
+   "ok": false,
+   "status": 0,
+   "error": "page.waitForURL: Timeout 60000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n====================",
+   "count": 0,
    "hash": "3491a1da2f0cb056",
-   "checkedAt": "2026-12-17T06:47:08.881Z",
+   "checkedAt": "2026-12-17T13:54:10.146Z",
    "changedAt": "2026-12-16T18:32:13.281Z"
   },
   {
@@ -265,7 +265,7 @@
    "error": "",
    "count": 0,
    "hash": "9a327c9e5613dad4",
-   "checkedAt": "2026-12-17T06:47:08.881Z",
+   "checkedAt": "2026-12-17T13:54:10.146Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -279,7 +279,7 @@
    "error": "",
    "count": 0,
    "hash": "2beecb0b24269228",
-   "checkedAt": "2026-12-17T06:47:08.881Z",
+   "checkedAt": "2026-12-17T13:54:10.146Z",
    "changedAt": "2026-12-03T02:49:36.671Z"
   },
   {
@@ -293,14 +293,14 @@
    "error": "",
    "count": 0,
    "hash": "62171bd5c058d22d",
-   "checkedAt": "2026-12-17T06:47:08.881Z",
+   "checkedAt": "2026-12-17T13:54:10.146Z",
    "changedAt": "2026-12-09T18:12:17.409Z"
   }
  ],
  "bopv": {
   "yy": "26",
-  "lastNumber": 240,
-  "lastDate": "2026-12-16",
+  "lastNumber": 241,
+  "lastDate": "2026-12-17",
   "filter": 2
  },
  "items": [
@@ -355,6 +355,56 @@
    "literal": "Plazo para presentar alegaciones: abierto desde el 17/12/2026 hasta el 31/12/2026, ambos inclusive.",
    "summary": "JEFE/A DE UNIDAD DE SALUD MENTAL DEL CENTRO DE SALUD MENTAL DE ARRASATE - RED DE SALUD MENTAL GIPUZKOA - Lista Provisional - Plazo para presentar alegaciones: abierto desde el 17/12/2026 hasta el 31/12/2026, ambos inclusive.",
    "url": "https://www.osakidetza.euskadi.eus/convocatorias-jefaturas-2026/webosk00-procon/es/adjuntos/261116_CONC_J_UNID_SALUD_MENT_RSMG_L_PROV.pdf"
+  },
+  {
+   "id": "lanpoltsa-4554",
+   "src": "lanpoltsa",
+   "process": "Listas de contratación temporal",
+   "kind": "Plazo",
+   "title": "Próxima Actualización de las Listas de Contratación 2021",
+   "org": "",
+   "categories": [],
+   "published": "2026-12-17",
+   "start": "2026-12-17",
+   "end": "2026-12-31",
+   "estimated": false,
+   "literal": "Durante el primer trimestre de 2027 se procederá a la actualización de TODAS las Listas de Contratación 2021, incorporando la información registrada hasta el 31 de diciembre de 2026.",
+   "summary": "Fecha de corte: 31 de diciembre de 2026 Durante el primer trimestre de 2027 se procederá a la actualización de TODAS las Listas de Contratación 2021, incorporando la información registrada hasta el 31 de diciembre de 2026. ¿Qué se actualizará?  Perfiles lingüísticos y títulos de euskera • Se incluirán los perfiles lingüísticos y títulos de euskera que consten en el CV, dentro del apartado “Alegación de requisitos y…",
+   "url": "https://lanpoltsa.osakidetza.eus/c28/avisos-generales"
+  },
+  {
+   "id": "lanpoltsa-4555",
+   "src": "lanpoltsa",
+   "process": "Listas de contratación temporal",
+   "kind": "Solicitud / inscripción",
+   "title": "Próxima Integración de Nuevas Solicitudes en las Listas de Contratación 2021",
+   "org": "",
+   "categories": [
+    "¡recuerda!"
+   ],
+   "published": "2026-12-17",
+   "start": "2026-12-17",
+   "end": "2026-12-31",
+   "estimated": false,
+   "literal": "Junto con la próxima actualización de las listas de contratación, se incorporarán las nuevas solicitudes realizadas hasta el 31 de diciembre de 2026 en las siguientes categorías:",
+   "summary": "Fecha de corte: 31 de diciembre de 2026 Junto con la próxima actualización de las listas de contratación, se incorporarán las nuevas solicitudes realizadas hasta el 31 de diciembre de 2026 en las siguientes categorías: • Personal Facultativo Médico. • F.E. Técnico/a de Psicología Clínica. • F.E. Técnico/a de Farmacia Hospitalaria. • Enfermería y sus especialidades. • Fisioterapeuta. • Auxiliar Enfermería ¿Qué debes…",
+   "url": "https://lanpoltsa.osakidetza.eus/c28/avisos-generales"
+  },
+  {
+   "id": "lanpoltsa-4556",
+   "src": "lanpoltsa",
+   "process": "Listas de contratación temporal",
+   "kind": "Publicación",
+   "title": "Proxima Integración de Nuevas Solicitudes en Auxiliar de Enfermería",
+   "org": "",
+   "categories": [],
+   "published": "2026-12-17",
+   "start": "",
+   "end": "",
+   "estimated": false,
+   "literal": "",
+   "summary": "Resolución 1970/2026, de 17 de diciembre de 2026, de la Directora de Recursos Humanos de Osakidetza-Servicio vasco de salud, por la que se procede a establecer la fecha de corte (31 de diciembre de 2026) para la integración de nuevas inscripciones a las listas vigentes de la categoría Auxiliar de Enfermería. Más información en el área privada.",
+   "url": "https://lanpoltsa.osakidetza.eus/c28/avisos-generales"
   },
   {
    "id": "bopv-13q2pt0",
@@ -706,6 +756,28 @@
    "literal": "Plazo para presentar alegaciones: abierto desde el 11/12/2026 hasta el 24/12/2026, ambos inclusive.",
    "summary": "JEFE/A DE SERVICIO SANITARIO (DIRECCIÓN DE ASISTENCIA SANITARIA) - DIRECCIÓN GENERAL - Lista Provisional - Plazo para presentar alegaciones: abierto desde el 11/12/2026 hasta el 24/12/2026, ambos inclusive.",
    "url": "https://www.osakidetza.euskadi.eus/convocatorias-jefaturas-2026/webosk00-procon/es/adjuntos/261102_CONC_J_SERV_ASIST_SANIT_DIR_GRAL_L_PROV_a.pdf"
+  },
+  {
+   "id": "temporal-7yw4x1",
+   "src": "temporal",
+   "process": "Listas de contratación temporal",
+   "kind": "Recurso de alzada",
+   "title": "Hoy, día 11 de diciembre de 2026, está prevista la publicación de las Listas de contratación temporal de la siguiente categoría/puesto funcional…",
+   "org": "",
+   "categories": [
+    "Oficial Mantenimiento Instalaciones"
+   ],
+   "published": "2026-12-11",
+   "start": "2026-12-11",
+   "end": "2027-01-11",
+   "estimated": false,
+   "literal": "Plazo para interponer recurso de alzada hasta el 11 de enero de 2027 (inclusive).",
+   "summary": "Hoy, día 11 de diciembre de 2026, está prevista la publicación de las Listas de contratación temporal de la siguiente categoría/puesto funcional actualizadas tras la rectificación de los errores detectados: OFICIAL MANTENIMIENTO INSTALACIONES Plazo para interponer recurso de alzada hasta el 11 de enero de 2027 (inclusive).",
+   "url": "https://www.osakidetza.euskadi.eus/contratacion-temporal/webosk00-procon/es/#:~:text=Hoy%2C%20d%C3%ADa%2011%20de%20diciembre%20de%202026",
+   "altUrl": "https://lanpoltsa.osakidetza.eus/c28/avisos-generales",
+   "aliases": [
+    "lanpoltsa-4548"
+   ]
   },
   {
    "id": "temporal-kgbn2n",
