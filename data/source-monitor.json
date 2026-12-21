@@ -1,6 +1,6 @@
 {
  "version": 2,
- "checkedAt": "2026-12-21T08:07:21.788Z",
+ "checkedAt": "2026-12-21T18:01:27.094Z",
  "sources": [
   {
    "key": "comisiones2026",
@@ -11,10 +11,10 @@
    "ok": true,
    "status": 200,
    "error": "",
-   "count": 174,
-   "hash": "ab30e51aa4d1dea8",
-   "checkedAt": "2026-12-21T08:07:21.788Z",
-   "changedAt": "2026-12-04T13:50:21.505Z"
+   "count": 175,
+   "hash": "dfde25672851ba20",
+   "checkedAt": "2026-12-21T18:01:27.094Z",
+   "changedAt": "2026-12-21T18:01:27.094Z"
   },
   {
    "key": "comisiones2025",
@@ -27,7 +27,7 @@
    "error": "",
    "count": 132,
    "hash": "77f324c1858c86af",
-   "checkedAt": "2026-12-21T08:07:21.788Z",
+   "checkedAt": "2026-12-21T18:01:27.094Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -39,10 +39,10 @@
    "ok": true,
    "status": 200,
    "error": "",
-   "count": 562,
-   "hash": "cc30cdeff7058edb",
-   "checkedAt": "2026-12-21T08:07:21.788Z",
-   "changedAt": "2026-12-16T18:32:13.281Z"
+   "count": 571,
+   "hash": "736495b31aef4dae",
+   "checkedAt": "2026-12-21T18:01:27.094Z",
+   "changedAt": "2026-12-21T18:01:27.094Z"
   },
   {
    "key": "jefaturas2025",
@@ -55,7 +55,7 @@
    "error": "",
    "count": 479,
    "hash": "66143b22347640ab",
-   "checkedAt": "2026-12-21T08:07:21.788Z",
+   "checkedAt": "2026-12-21T18:01:27.094Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -69,7 +69,7 @@
    "error": "",
    "count": 31,
    "hash": "6c81d1fd24b4ea89",
-   "checkedAt": "2026-12-21T08:07:21.788Z",
+   "checkedAt": "2026-12-21T18:01:27.094Z",
    "changedAt": "2026-12-18T22:56:47.250Z"
   },
   {
@@ -83,7 +83,7 @@
    "error": "",
    "count": 54,
    "hash": "a304df315c59aa2c",
-   "checkedAt": "2026-12-21T08:07:21.788Z",
+   "checkedAt": "2026-12-21T18:01:27.094Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -97,7 +97,7 @@
    "error": "",
    "count": 87,
    "hash": "e9864f1c52921284",
-   "checkedAt": "2026-12-21T08:07:21.788Z",
+   "checkedAt": "2026-12-21T18:01:27.094Z",
    "changedAt": "2026-12-17T13:54:10.146Z"
   },
   {
@@ -111,7 +111,7 @@
    "error": "",
    "count": 276,
    "hash": "10dc0e9c9bfe69a6",
-   "checkedAt": "2026-12-21T08:07:21.788Z",
+   "checkedAt": "2026-12-21T18:01:27.094Z",
    "changedAt": "2026-12-17T13:54:10.146Z"
   },
   {
@@ -125,7 +125,7 @@
    "error": "",
    "count": 25,
    "hash": "aad9c6a3aac17b0f",
-   "checkedAt": "2026-12-21T08:07:21.788Z",
+   "checkedAt": "2026-12-21T18:01:27.094Z",
    "changedAt": "2026-12-18T22:56:47.250Z"
   },
   {
@@ -139,7 +139,7 @@
    "error": "",
    "count": 83,
    "hash": "a6baac4fb1fc60c0",
-   "checkedAt": "2026-12-21T08:07:21.788Z",
+   "checkedAt": "2026-12-21T18:01:27.094Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -153,7 +153,7 @@
    "error": "",
    "count": 164,
    "hash": "6f0586c40b65c8fe",
-   "checkedAt": "2026-12-21T08:07:21.788Z",
+   "checkedAt": "2026-12-21T18:01:27.094Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -167,7 +167,7 @@
    "error": "",
    "count": 21,
    "hash": "ff9210a812239484",
-   "checkedAt": "2026-12-21T08:07:21.788Z",
+   "checkedAt": "2026-12-21T18:01:27.094Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -181,7 +181,7 @@
    "error": "",
    "count": 3,
    "hash": "3ff1c551e57dff5d",
-   "checkedAt": "2026-12-21T08:07:21.788Z",
+   "checkedAt": "2026-12-21T18:01:27.094Z",
    "changedAt": "2026-10-28T14:42:46.786Z"
   },
   {
@@ -195,7 +195,7 @@
    "error": "",
    "count": 0,
    "hash": "6e896a9e7badf5d5",
-   "checkedAt": "2026-12-21T08:07:21.788Z",
+   "checkedAt": "2026-12-21T18:01:27.094Z",
    "changedAt": "2026-12-07T22:19:02.202Z"
   },
   {
@@ -209,7 +209,7 @@
    "error": "",
    "count": 39,
    "hash": "c6e060ded05ace00",
-   "checkedAt": "2026-12-21T08:07:21.788Z",
+   "checkedAt": "2026-12-21T18:01:27.094Z",
    "changedAt": "2026-11-26T09:01:55.571Z"
   },
   {
@@ -223,7 +223,7 @@
    "error": "",
    "count": 44,
    "hash": "2ea49bf0eb25d87f",
-   "checkedAt": "2026-12-21T08:07:21.788Z",
+   "checkedAt": "2026-12-21T18:01:27.094Z",
    "changedAt": "2026-11-08T09:35:21.464Z"
   },
   {
@@ -235,9 +235,9 @@
    "ok": true,
    "status": 200,
    "error": "",
-   "count": 11,
+   "count": 0,
    "hash": "60781bbcdce9505b",
-   "checkedAt": "2026-12-21T08:07:21.788Z",
+   "checkedAt": "2026-12-21T18:01:27.094Z",
    "changedAt": "2026-12-21T08:07:21.788Z"
   },
   {
@@ -249,10 +249,10 @@
    "ok": true,
    "status": 200,
    "error": "",
-   "count": 129,
-   "hash": "3491a1da2f0cb056",
-   "checkedAt": "2026-12-21T08:07:21.788Z",
-   "changedAt": "2026-12-16T18:32:13.281Z"
+   "count": 131,
+   "hash": "9878dd0bd2aeccb0",
+   "checkedAt": "2026-12-21T18:01:27.094Z",
+   "changedAt": "2026-12-21T18:01:27.094Z"
   },
   {
    "key": "traslados",
@@ -265,7 +265,7 @@
    "error": "",
    "count": 0,
    "hash": "9a327c9e5613dad4",
-   "checkedAt": "2026-12-21T08:07:21.788Z",
+   "checkedAt": "2026-12-21T18:01:27.094Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -279,7 +279,7 @@
    "error": "",
    "count": 0,
    "hash": "2beecb0b24269228",
-   "checkedAt": "2026-12-21T08:07:21.788Z",
+   "checkedAt": "2026-12-21T18:01:27.094Z",
    "changedAt": "2026-12-03T02:49:36.671Z"
   },
   {
@@ -293,7 +293,7 @@
    "error": "",
    "count": 0,
    "hash": "e4c2e7b4a63366fc",
-   "checkedAt": "2026-12-21T08:07:21.788Z",
+   "checkedAt": "2026-12-21T18:01:27.094Z",
    "changedAt": "2026-12-18T22:56:47.250Z"
   }
  ],
@@ -319,6 +319,186 @@
    "literal": "NOTA INFORMATIVA: Resultados pruebas fin de semana del 6 al 8 de noviembre - OPE 23-24-25",
    "summary": "Se informa a las personas aspirantes inscritas en el proceso selectivo de la OPE 2023-2024-2025 que, tras detectar diversos errores en los documentos iniciales, se ha publicado una nueva versión corregida de las baterías de preguntas para las siguientes categorías profesionales: Cirugía Oral y Maxilofacial Cirugía Torácica Cirugía General y Aparato Digestivo Enfermedades Infecciosas Los nuevos archivos ya se…",
    "url": "https://www.osakidetza.euskadi.eus/ope-2023-2024-2025/webosk00-procon/es/#:~:text=Se%20informa%20a%20las%20personas%20aspirantes%20inscritas"
+  },
+  {
+   "id": "comisiones2026-1agz28y",
+   "src": "comisiones2026",
+   "process": "Comisiones de servicios",
+   "kind": "Solicitud / inscripción",
+   "title": "Técnico/a Responsable de Área Corporativa-Técnico/a Superior de Organización Servicio Formación",
+   "org": "Dirección General",
+   "categories": [
+    "Técnico/a Responsable de Área Corporativa-Técnico/a Superior de Organización Servicio Formación"
+   ],
+   "published": "2026-12-22",
+   "start": "2026-12-22",
+   "end": "2027-01-07",
+   "estimated": false,
+   "literal": "Plazo de presentación de solicitudes: abierto desde el 22/12/2026 hasta el 07/01/2027, ambos inclusive.",
+   "summary": "TÉCNICO/A RESPONSABLE DE ÁREA CORPORATIVA-TÉCNICO/A SUPERIOR DE ORGANIZACIÓN SERVICIO FORMACIÓN - DIRECCIÓN GENERAL - Plazo de presentación de solicitudes: abierto desde el 22/12/2026 hasta el 07/01/2027, ambos inclusive.",
+   "url": "https://www.osakidetza.euskadi.eus/comisiones-servicios-2026/webosk00-procon/es/adjuntos/261221_C_SERV_PIT_TCO_RES_FORM_DIR_RRHH_a.pdf"
+  },
+  {
+   "id": "jefaturas2026-10vsl38",
+   "src": "jefaturas2026",
+   "process": "Jefaturas (concurso de méritos)",
+   "kind": "Solicitud / inscripción",
+   "title": "Supervisor/a General de Enfermería",
+   "org": "OSI Donostialdea",
+   "categories": [
+    "Supervisor/a General de Enfermería"
+   ],
+   "published": "2026-12-22",
+   "start": "2026-12-22",
+   "end": "2027-01-14",
+   "estimated": false,
+   "literal": "Plazo de presentación de solicitudes: abierto desde el 22/12/2026 hasta el 14/01/2027, ambos inclusive.",
+   "summary": "SUPERVISOR/A GENERAL DE ENFERMERÍA - OSI DONOSTIALDEA - Plazo de presentación de solicitudes: abierto desde el 22/12/2026 hasta el 14/01/2027, ambos inclusive.",
+   "url": "https://www.osakidetza.euskadi.eus/convocatorias-jefaturas-2026/webosk00-procon/es/adjuntos/261221_L_DESIG_SUPERV_GRAL_OSI_DONOSTIALDEA_a.pdf"
+  },
+  {
+   "id": "jefaturas2026-14pxfz8",
+   "src": "jefaturas2026",
+   "process": "Jefaturas (concurso de méritos)",
+   "kind": "Solicitud / inscripción",
+   "title": "Supervisor/a de Urgencias Generales de Enfermería",
+   "org": "OSI Donostialdea",
+   "categories": [
+    "Supervisor/a de Urgencias Generales de Enfermería"
+   ],
+   "published": "2026-12-22",
+   "start": "2026-12-22",
+   "end": "2027-01-14",
+   "estimated": false,
+   "literal": "Plazo de presentación de solicitudes: abierto desde el 22/12/2026 hasta el 14/01/2027, ambos inclusive.",
+   "summary": "SUPERVISOR/A DE URGENCIAS GENERALES DE ENFERMERÍA - OSI DONOSTIALDEA - Plazo de presentación de solicitudes: abierto desde el 22/12/2026 hasta el 14/01/2027, ambos inclusive.",
+   "url": "https://www.osakidetza.euskadi.eus/convocatorias-jefaturas-2026/webosk00-procon/es/adjuntos/261221_L_DESIG_SUPERV_URG_OSI_DONOSTIALDEA_a.pdf"
+  },
+  {
+   "id": "jefaturas2026-1b23xg3",
+   "src": "jefaturas2026",
+   "process": "Jefaturas (concurso de méritos)",
+   "kind": "Solicitud / inscripción",
+   "title": "Supervisor/a Cardiología (Aranzazu 1ª4ª)",
+   "org": "OSI Donostialdea",
+   "categories": [
+    "Supervisor/a Cardiología"
+   ],
+   "published": "2026-12-22",
+   "start": "2026-12-22",
+   "end": "2027-01-14",
+   "estimated": false,
+   "literal": "Plazo de presentación de solicitudes: abierto desde el 22/12/2026 hasta el 14/01/2027, ambos inclusive.",
+   "summary": "SUPERVISOR/A CARDIOLOGÍA (ARANZAZU 1ª4ª) - OSI DONOSTIALDEA - Plazo de presentación de solicitudes: abierto desde el 22/12/2026 hasta el 14/01/2027, ambos inclusive.",
+   "url": "https://www.osakidetza.euskadi.eus/convocatorias-jefaturas-2026/webosk00-procon/es/adjuntos/261221_L_DESIG_SUPERV_CARDIO_OSI_DONOSTIALDEA_a.pdf"
+  },
+  {
+   "id": "jefaturas2026-atp6cb",
+   "src": "jefaturas2026",
+   "process": "Jefaturas (concurso de méritos)",
+   "kind": "Solicitud / inscripción",
+   "title": "Supervisor/a UGC Pcron Responsable Enfermería (1ª Amara)",
+   "org": "OSI Donostialdea",
+   "categories": [
+    "Supervisor/a UGC Pcron Responsable Enfermería"
+   ],
+   "published": "2026-12-22",
+   "start": "2026-12-22",
+   "end": "2027-01-14",
+   "estimated": false,
+   "literal": "Plazo de presentación de solicitudes: abierto desde el 22/12/2026 hasta el 14/01/2027, ambos inclusive.",
+   "summary": "SUPERVISOR/A UGC PCRON RESPONSABLE ENFERMERÍA (1ª AMARA) - OSI DONOSTIALDEA - Plazo de presentación de solicitudes: abierto desde el 22/12/2026 hasta el 14/01/2027, ambos inclusive.",
+   "url": "https://www.osakidetza.euskadi.eus/convocatorias-jefaturas-2026/webosk00-procon/es/adjuntos/261221_L_DESIG_SUPERV_ENF_OSI_DONOSTIALDEA_a.pdf"
+  },
+  {
+   "id": "jefaturas2026-l7n4q1",
+   "src": "jefaturas2026",
+   "process": "Jefaturas (concurso de méritos)",
+   "kind": "Solicitud / inscripción",
+   "title": "Supervisor/a Hospital Donostia-Hospital de Día Onco-Hematología",
+   "org": "OSI Donostialdea",
+   "categories": [
+    "Supervisor/a Hospital Donostia-Hospital de Día Onco-Hematología"
+   ],
+   "published": "2026-12-22",
+   "start": "2026-12-22",
+   "end": "2027-01-14",
+   "estimated": false,
+   "literal": "Plazo de presentación de solicitudes: abierto desde el 22/12/2026 hasta el 14/01/2027, ambos inclusive.",
+   "summary": "SUPERVISOR/A HOSPITAL DONOSTIA-HOSPITAL DE DÍA ONCO-HEMATOLOGÍA - OSI DONOSTIALDEA - Plazo de presentación de solicitudes: abierto desde el 22/12/2026 hasta el 14/01/2027, ambos inclusive.",
+   "url": "https://www.osakidetza.euskadi.eus/convocatorias-jefaturas-2026/webosk00-procon/es/adjuntos/261221_L_DESIG_SUPERV_ONCO-HEMA_OSI_DONOSTIALDEA_a.pdf"
+  },
+  {
+   "id": "jefaturas2026-me0rzr",
+   "src": "jefaturas2026",
+   "process": "Jefaturas (concurso de méritos)",
+   "kind": "Recurso de alzada",
+   "title": "Supervisor/a de Coordinación · Nombramiento",
+   "org": "Emergencias",
+   "categories": [
+    "Supervisor/a de Coordinación"
+   ],
+   "published": "2026-12-22",
+   "start": "2026-12-22",
+   "end": "2027-01-21",
+   "estimated": false,
+   "literal": "Plazo para presentar recursos de alzada: abierto desde el 22/12/2026 hasta el 21/01/2027, ambos inclusive.",
+   "summary": "SUPERVISOR/A DE COORDINACIÓN - NOMBRAMIENTO - EMERGENCIAS - Plazo para presentar recursos de alzada: abierto desde el 22/12/2026 hasta el 21/01/2027, ambos inclusive.",
+   "url": "https://www.osakidetza.euskadi.eus/convocatorias-jefaturas-2026/webosk00-procon/es/adjuntos/261028_L_DESIG_SUPERV_COORD_EMERGENCIAS_NOMBR_a.pdf"
+  },
+  {
+   "id": "jefaturas2026-qkqa9q",
+   "src": "jefaturas2026",
+   "process": "Jefaturas (concurso de méritos)",
+   "kind": "Recurso de alzada",
+   "title": "Jefe/a de Sección Corporativa (Expedientes) · Declarada Desierta",
+   "org": "Dirección General",
+   "categories": [
+    "Jefe/a de Sección Corporativa"
+   ],
+   "published": "2026-12-22",
+   "start": "2026-12-22",
+   "end": "2027-01-21",
+   "estimated": false,
+   "literal": "Plazo para presentar recursos de alzada: abierto desde el 22/12/2026 hasta el 21/01/2027, ambos inclusive.",
+   "summary": "JEFE/A DE SECCIÓN CORPORATIVA (EXPEDIENTES) - DECLARADA DESIERTA - DIRECCIÓN GENERAL - Plazo para presentar recursos de alzada: abierto desde el 22/12/2026 hasta el 21/01/2027, ambos inclusive.",
+   "url": "https://www.osakidetza.euskadi.eus/convocatorias-jefaturas-2026/webosk00-procon/es/adjuntos/261008_L_DESIG_J_SEC_COMPRAS_DIR_RRHH_DESIER_DEF_a.pdf"
+  },
+  {
+   "id": "jefaturas2026-uf4xze",
+   "src": "jefaturas2026",
+   "process": "Jefaturas (concurso de méritos)",
+   "kind": "Recurso de alzada",
+   "title": "Jefe/a de Sección Sanitaria de Neurología · Nombramiento",
+   "org": "OSI Araba",
+   "categories": [
+    "Jefe/a de Sección Sanitaria de Neurología"
+   ],
+   "published": "2026-12-22",
+   "start": "2026-12-22",
+   "end": "2027-01-21",
+   "estimated": false,
+   "literal": "Plazo para presentar recursos de alzada: abierto desde el 22/12/2026 hasta el 21/01/2027, ambos inclusive.",
+   "summary": "JEFE/A DE SECCIÓN SANITARIA DE NEUROLOGÍA - NOMBRAMIENTO - OSI ARABA - Plazo para presentar recursos de alzada: abierto desde el 22/12/2026 hasta el 21/01/2027, ambos inclusive.",
+   "url": "https://www.osakidetza.euskadi.eus/convocatorias-jefaturas-2026/webosk00-procon/es/adjuntos/260423_CONC_J_SEC_NEURO_OSI_ARABA_NOMBR_a.pdf"
+  },
+  {
+   "id": "jefaturas2026-vvwxi1",
+   "src": "jefaturas2026",
+   "process": "Jefaturas (concurso de méritos)",
+   "kind": "Recurso de alzada",
+   "title": "Supervisora del Servicio de Reanimación · Cese",
+   "org": "OSI Goierri-Urola Garaia",
+   "categories": [
+    "Supervisora del Servicio de Reanimación"
+   ],
+   "published": "2026-12-22",
+   "start": "2026-12-22",
+   "end": "2027-01-21",
+   "estimated": false,
+   "literal": "Plazo para presentar recursos de alzada: abierto desde el 22/12/2026 hasta el 21/01/2027, ambos inclusive.",
+   "summary": "SUPERVISORA DEL SERVICIO DE REANIMACIÓN - OSI GOIERRI-UROLA GARAIA - CESE - Plazo para presentar recursos de alzada: abierto desde el 22/12/2026 hasta el 21/01/2027, ambos inclusive.",
+   "url": "https://www.osakidetza.euskadi.eus/convocatorias-jefaturas-2026/webosk00-procon/es/adjuntos/230529_L_DESIG_SUPERV_REANI_OSI_GOIERRI_CESE_a.pdf"
   },
   {
    "id": "bopv-12exg73",
@@ -517,6 +697,50 @@
    "literal": "Séptimo.– Al amparo de lo establecido en la base 9.8 del Acuerdo de 27 de noviembre de 2019, del Consejo de Administración de Osakidetza-Servicio vasco de salud, contra esta Resolución podrá interponerse recurso de alzada ante el Consejo de Administración de Osakidetza-Servicio vasco de salud en el plazo de un mes a contar desde el día siguiente a su publicación en el BOPV. (fecha final calculada: un mes desde el día siguiente a la publicación; compruébala en la resolución).",
    "summary": "RESOLUCIÓN 1929/2026, de 25 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se hacen públicas las relaciones de personas admitidas y excluidas y se procede a la asignación definitiva de destinos convocados en el ciclo de diciembre 2025 del concurso de traslados abierto y permanente de la categoría/puesto funcional de facultativo/a especialista médico/a de medicina del trabajo,…",
    "url": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2026/12/2605393a.shtml"
+  },
+  {
+   "id": "ctap-hfllhv",
+   "src": "ctap",
+   "process": "Traslados",
+   "kind": "Publicación",
+   "title": "Asignación definitiva de destinos · ciclo mayo 2026",
+   "org": "",
+   "categories": [
+    "Técnico/a Especialista en Dietética",
+    "Técnico/a Especialista en Audioprótesis",
+    "Oficial Mantenimiento Mecánico",
+    "Oficial Mantenimiento Carpintería"
+   ],
+   "published": "2026-12-21",
+   "start": "",
+   "end": "",
+   "estimated": false,
+   "literal": "",
+   "summary": "Se procede a la publicación el día 21 de diciembre de 2026, en el Boletín Oficial del País Vasco y en la página web de Osakidetza-Servicio vasco de salud, de las Resoluciones de la directora general de Osakidetza-Servicio vasco de salud que contienen la relación definitiva de personas admitidas y excluidas y la asignación definitiva de destinos correspondientes al ciclo de diciembre 2025 del concurso de traslados…",
+   "url": "https://hh-sp.osakidetza.eus/B96/home_usuario_publico.xhtml"
+  },
+  {
+   "id": "ctap-vujjjy",
+   "src": "ctap",
+   "process": "Traslados",
+   "kind": "Publicación",
+   "title": "Asignación definitiva de destinos · ciclo diciembre 2025",
+   "org": "",
+   "categories": [
+    "Fac. Esp. Médico/a Medicina del Trabajo",
+    "Fac. Esp. Médico/a Neurocirugía",
+    "Fac. Esp. Médico/a Reumatología",
+    "Fac. Esp. Médico/a UGS",
+    "Fac. Esp. Médico/a-Técnico/a Unidad Investigación",
+    "Fac. Esp. Técnico/a Farmacia Hospitalaria"
+   ],
+   "published": "2026-12-21",
+   "start": "",
+   "end": "",
+   "estimated": false,
+   "literal": "",
+   "summary": "Se procede a la publicación el día 21 de diciembre de 2026, en el Boletín Oficial del País Vasco y en la página web de Osakidetza-Servicio vasco de salud, de las Resoluciones de la directora general de Osakidetza-Servicio vasco de salud que contienen la relación definitiva de personas admitidas y excluidas y la asignación definitiva de destinos correspondientes al ciclo de diciembre 2025 del concurso de traslados…",
+   "url": "https://hh-sp.osakidetza.eus/B96/home_usuario_publico.xhtml"
   },
   {
    "id": "directivos2026-yj35hp",
