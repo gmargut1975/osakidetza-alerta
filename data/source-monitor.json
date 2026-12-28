@@ -1,6 +1,6 @@
 {
  "version": 2,
- "checkedAt": "2026-12-28T02:32:17.927Z",
+ "checkedAt": "2026-12-28T10:39:12.875Z",
  "sources": [
   {
    "key": "comisiones2026",
@@ -13,7 +13,7 @@
    "error": "",
    "count": 175,
    "hash": "dfde25672851ba20",
-   "checkedAt": "2026-12-28T02:32:17.927Z",
+   "checkedAt": "2026-12-28T10:39:12.875Z",
    "changedAt": "2026-12-21T18:01:27.094Z"
   },
   {
@@ -27,7 +27,7 @@
    "error": "",
    "count": 132,
    "hash": "77f324c1858c86af",
-   "checkedAt": "2026-12-28T02:32:17.927Z",
+   "checkedAt": "2026-12-28T10:39:12.875Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -39,10 +39,10 @@
    "ok": true,
    "status": 200,
    "error": "",
-   "count": 573,
-   "hash": "8aa0275898ea7035",
-   "checkedAt": "2026-12-28T02:32:17.927Z",
-   "changedAt": "2026-12-23T14:31:54.166Z"
+   "count": 574,
+   "hash": "d6c1d155c583f5a9",
+   "checkedAt": "2026-12-28T10:39:12.875Z",
+   "changedAt": "2026-12-28T10:39:12.875Z"
   },
   {
    "key": "jefaturas2025",
@@ -55,7 +55,7 @@
    "error": "",
    "count": 479,
    "hash": "66143b22347640ab",
-   "checkedAt": "2026-12-28T02:32:17.927Z",
+   "checkedAt": "2026-12-28T10:39:12.875Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -69,7 +69,7 @@
    "error": "",
    "count": 31,
    "hash": "6c81d1fd24b4ea89",
-   "checkedAt": "2026-12-28T02:32:17.927Z",
+   "checkedAt": "2026-12-28T10:39:12.875Z",
    "changedAt": "2026-12-18T22:56:47.250Z"
   },
   {
@@ -83,7 +83,7 @@
    "error": "",
    "count": 54,
    "hash": "a304df315c59aa2c",
-   "checkedAt": "2026-12-28T02:32:17.927Z",
+   "checkedAt": "2026-12-28T10:39:12.875Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -97,7 +97,7 @@
    "error": "",
    "count": 87,
    "hash": "e9864f1c52921284",
-   "checkedAt": "2026-12-28T02:32:17.927Z",
+   "checkedAt": "2026-12-28T10:39:12.875Z",
    "changedAt": "2026-12-17T13:54:10.146Z"
   },
   {
@@ -111,7 +111,7 @@
    "error": "",
    "count": 277,
    "hash": "38438a5d6884af3c",
-   "checkedAt": "2026-12-28T02:32:17.927Z",
+   "checkedAt": "2026-12-28T10:39:12.875Z",
    "changedAt": "2026-12-22T20:56:06.912Z"
   },
   {
@@ -125,7 +125,7 @@
    "error": "",
    "count": 25,
    "hash": "aad9c6a3aac17b0f",
-   "checkedAt": "2026-12-28T02:32:17.927Z",
+   "checkedAt": "2026-12-28T10:39:12.875Z",
    "changedAt": "2026-12-18T22:56:47.250Z"
   },
   {
@@ -139,7 +139,7 @@
    "error": "",
    "count": 83,
    "hash": "a6baac4fb1fc60c0",
-   "checkedAt": "2026-12-28T02:32:17.927Z",
+   "checkedAt": "2026-12-28T10:39:12.875Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -153,7 +153,7 @@
    "error": "",
    "count": 164,
    "hash": "6f0586c40b65c8fe",
-   "checkedAt": "2026-12-28T02:32:17.927Z",
+   "checkedAt": "2026-12-28T10:39:12.875Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -167,7 +167,7 @@
    "error": "",
    "count": 21,
    "hash": "ff9210a812239484",
-   "checkedAt": "2026-12-28T02:32:17.927Z",
+   "checkedAt": "2026-12-28T10:39:12.875Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -181,7 +181,7 @@
    "error": "",
    "count": 3,
    "hash": "3ff1c551e57dff5d",
-   "checkedAt": "2026-12-28T02:32:17.927Z",
+   "checkedAt": "2026-12-28T10:39:12.875Z",
    "changedAt": "2026-10-28T14:42:46.786Z"
   },
   {
@@ -195,7 +195,7 @@
    "error": "",
    "count": 0,
    "hash": "6e896a9e7badf5d5",
-   "checkedAt": "2026-12-28T02:32:17.927Z",
+   "checkedAt": "2026-12-28T10:39:12.875Z",
    "changedAt": "2026-12-07T22:19:02.202Z"
   },
   {
@@ -209,7 +209,7 @@
    "error": "",
    "count": 39,
    "hash": "c6e060ded05ace00",
-   "checkedAt": "2026-12-28T02:32:17.927Z",
+   "checkedAt": "2026-12-28T10:39:12.875Z",
    "changedAt": "2026-11-26T09:01:55.571Z"
   },
   {
@@ -223,7 +223,7 @@
    "error": "",
    "count": 44,
    "hash": "2ea49bf0eb25d87f",
-   "checkedAt": "2026-12-28T02:32:17.927Z",
+   "checkedAt": "2026-12-28T10:39:12.875Z",
    "changedAt": "2026-11-08T09:35:21.464Z"
   },
   {
@@ -236,9 +236,9 @@
    "status": 200,
    "error": "",
    "count": 0,
-   "hash": "ee390f2fbe3d0d75",
-   "checkedAt": "2026-12-28T02:32:17.927Z",
-   "changedAt": "2026-12-24T14:32:24.117Z"
+   "hash": "a3638028f5d7078c",
+   "checkedAt": "2026-12-28T10:39:12.875Z",
+   "changedAt": "2026-12-28T10:39:12.875Z"
   },
   {
    "key": "ctap",
@@ -249,10 +249,10 @@
    "ok": true,
    "status": 200,
    "error": "",
-   "count": 131,
-   "hash": "9878dd0bd2aeccb0",
-   "checkedAt": "2026-12-28T02:32:17.927Z",
-   "changedAt": "2026-12-21T18:01:27.094Z"
+   "count": 132,
+   "hash": "8faf3c2bde1d126c",
+   "checkedAt": "2026-12-28T10:39:12.875Z",
+   "changedAt": "2026-12-28T10:39:12.875Z"
   },
   {
    "key": "traslados",
@@ -265,7 +265,7 @@
    "error": "",
    "count": 0,
    "hash": "9a327c9e5613dad4",
-   "checkedAt": "2026-12-28T02:32:17.927Z",
+   "checkedAt": "2026-12-28T10:39:12.875Z",
    "changedAt": "2026-10-23T10:17:45.441Z"
   },
   {
@@ -279,7 +279,7 @@
    "error": "",
    "count": 0,
    "hash": "2beecb0b24269228",
-   "checkedAt": "2026-12-28T02:32:17.927Z",
+   "checkedAt": "2026-12-28T10:39:12.875Z",
    "changedAt": "2026-12-03T02:49:36.671Z"
   },
   {
@@ -293,14 +293,14 @@
    "error": "",
    "count": 0,
    "hash": "e4c2e7b4a63366fc",
-   "checkedAt": "2026-12-28T02:32:17.927Z",
+   "checkedAt": "2026-12-28T10:39:12.875Z",
    "changedAt": "2026-12-18T22:56:47.250Z"
   }
  ],
  "bopv": {
   "yy": "26",
-  "lastNumber": 246,
-  "lastDate": "2026-12-24",
+  "lastNumber": 247,
+  "lastDate": "2026-12-28",
   "filter": 2
  },
  "items": [
@@ -319,6 +319,43 @@
    "literal": "NOTA INFORMATIVA: Resultados pruebas fin de semana del 6 al 8 de noviembre - OPE 23-24-25",
    "summary": "Se informa a las personas aspirantes inscritas en el proceso selectivo de la OPE 2023-2024-2025 que, tras detectar diversos errores en los documentos iniciales, se ha publicado una nueva versión corregida de las baterías de preguntas para las siguientes categorías profesionales: Cirugía Oral y Maxilofacial Cirugía Torácica Cirugía General y Aparato Digestivo Enfermedades Infecciosas Los nuevos archivos ya se…",
    "url": "https://www.osakidetza.euskadi.eus/ope-2023-2024-2025/webosk00-procon/es/#:~:text=Se%20informa%20a%20las%20personas%20aspirantes%20inscritas"
+  },
+  {
+   "id": "jefaturas2026-86hd5m",
+   "src": "jefaturas2026",
+   "process": "Jefaturas (concurso de méritos)",
+   "kind": "Recurso de alzada",
+   "title": "Jefe/a de Servicio de Anatomía Patológica · Lista Definitiva/Comisión de valoración",
+   "org": "OSI Donostialdea",
+   "categories": [
+    "Jefe/a de Servicio de Anatomía Patológica"
+   ],
+   "published": "2026-12-29",
+   "start": "2026-12-29",
+   "end": "2027-01-28",
+   "estimated": false,
+   "literal": "Plazo para presentar recursos de alzada: abierto desde el 29/12/2026 hasta el 28/01/2027, ambos inclusive.",
+   "summary": "JEFE/A DE SERVICIO DE ANATOMÍA PATOLÓGICA - OSI DONOSTIALDEA - Lista Definitiva/Comisión de valoración - Plazo para presentar recursos de alzada: abierto desde el 29/12/2026 hasta el 28/01/2027, ambos inclusive.",
+   "url": "https://www.osakidetza.euskadi.eus/convocatorias-jefaturas-2026/webosk00-procon/es/adjuntos/261022_CONC_J_SERV_ANAT_PATOL_OSI_DONOSTIALDEA_L_DEF_COM_VALOR_a.pdf"
+  },
+  {
+   "id": "ctap-awc9n1",
+   "src": "ctap",
+   "process": "Traslados",
+   "kind": "Reclamación",
+   "title": "Asignación provisional de destinos · ciclo mayo 2026",
+   "org": "",
+   "categories": [
+    "Fac. Esp. Médico/a Anestesiología y Reanimación",
+    "Fac. Esp. Médico/a Oncología Radioterápica"
+   ],
+   "published": "2026-12-28",
+   "start": "2026-12-28",
+   "end": "2027-01-13",
+   "estimated": false,
+   "literal": "Plazo reclamaciones: 10 días hábiles, hasta el día 13/01/2027 incluido.",
+   "summary": "Se procede a la publicación de las Resoluciones de la Directora de Personas y Talento de Osakidetza-Servicio vasco de salud que contienen la relación provisional de personas admitidas y excluidas y la asignación provisional de destinos correspondientes al ciclo de mayo 2026 del concurso de traslados abierto y permanente de las siguientes categorías: 1. FAC. ESP. MÉDICO/A ANESTESIOLOGÍA Y REANIMACIÓN 2. FAC. ESP.…",
+   "url": "https://hh-sp.osakidetza.eus/B96/home_usuario_publico.xhtml"
   },
   {
    "id": "jefaturas2026-bi1xok",
